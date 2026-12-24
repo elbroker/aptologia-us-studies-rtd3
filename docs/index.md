@@ -3126,3 +3126,213 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Commute Time in ZIP Code 85383 (Peoria, AZ): 8.6% Travel an Hour or More](commute-time-85383.md) — source: <https://www.aptologia.com/us/studies/commute-time/85383>
 - [Commute Time in ZIP Code 85756 (Tucson, AZ): 4.1% Travel an Hour or More](commute-time-85756.md) — source: <https://www.aptologia.com/us/studies/commute-time/85756>
 - [Commute Time in ZIP Code 87068 (Bosque Farms, NM): 5.9% Travel an Hour or More](commute-time-87068.md) — source: <https://www.aptologia.com/us/studies/commute-time/87068>
+- [Commute Time in ZIP Code 87114 (Albuquerque, NM): 4.5% Travel an Hour or More](commute-time-87114.md) — source: <https://www.aptologia.com/us/studies/commute-time/87114>
+- [Commute Time in ZIP Code 87401 (Farmington, NM): 6.4% Travel an Hour or More](commute-time-87401.md) — source: <https://www.aptologia.com/us/studies/commute-time/87401>
+- [Commute Time in ZIP Code 87529 (El Prado, NM): 1.1% Travel an Hour or More](commute-time-87529.md) — source: <https://www.aptologia.com/us/studies/commute-time/87529>
+- [Commute Time in ZIP Code 88007 (Las Cruces, NM): 5.4% Travel an Hour or More](commute-time-88007.md) — source: <https://www.aptologia.com/us/studies/commute-time/88007>
+- [Commute Time in ZIP Code 88203 (Roswell, NM): 5.5% Travel an Hour or More](commute-time-88203.md) — source: <https://www.aptologia.com/us/studies/commute-time/88203>
+- [Commute Time in ZIP Code 89011 (Henderson, NV): 2.3% Travel an Hour or More](commute-time-89011.md) — source: <https://www.aptologia.com/us/studies/commute-time/89011>
+- [Commute Time in ZIP Code 89074 (Henderson, NV): 3.1% Travel an Hour or More](commute-time-89074.md) — source: <https://www.aptologia.com/us/studies/commute-time/89074>
+- [Commute Time in ZIP Code 89115 (Las Vegas, NV): 5.0% Travel an Hour or More](commute-time-89115.md) — source: <https://www.aptologia.com/us/studies/commute-time/89115>
+- [Commute Time in ZIP Code 89134 (Las Vegas, NV): 3.5% Travel an Hour or More](commute-time-89134.md) — source: <https://www.aptologia.com/us/studies/commute-time/89134>
+- [Commute Time in ZIP Code 89149 (Las Vegas, NV): 3.3% Travel an Hour or More](commute-time-89149.md) — source: <https://www.aptologia.com/us/studies/commute-time/89149>
+- [Commute Time in ZIP Code 89434 (Sparks, NV): 4.6% Travel an Hour or More](commute-time-89434.md) — source: <https://www.aptologia.com/us/studies/commute-time/89434>
+- [Commute Time in ZIP Code 89521 (Reno, NV): 2.9% Travel an Hour or More](commute-time-89521.md) — source: <https://www.aptologia.com/us/studies/commute-time/89521>
+- [Commute Time in ZIP Code 90280 (South Gate, CA): 14.4% Travel an Hour or More](commute-time-90280.md) — source: <https://www.aptologia.com/us/studies/commute-time/90280>
+- [Commute Time in ZIP Code 91744 (La Puente, CA): 12.6% Travel an Hour or More](commute-time-91744.md) — source: <https://www.aptologia.com/us/studies/commute-time/91744>
+- [Commute Time in ZIP Code 92345 (Hesperia, CA): 28.7% Travel an Hour or More](commute-time-92345.md) — source: <https://www.aptologia.com/us/studies/commute-time/92345>
+- [Commute Time in ZIP Code 92804 (Anaheim, CA): 7.5% Travel an Hour or More](commute-time-92804.md) — source: <https://www.aptologia.com/us/studies/commute-time/92804>
+- [Commute Time in ZIP Code 93536 (Lancaster, CA): 16.4% Travel an Hour or More](commute-time-93536.md) — source: <https://www.aptologia.com/us/studies/commute-time/93536>
+- [Commute Time in ZIP Code 94544 (Hayward, CA): 11.3% Travel an Hour or More](commute-time-94544.md) — source: <https://www.aptologia.com/us/studies/commute-time/94544>
+- [Commute Time in ZIP Code 95747 (Roseville, CA): 9.9% Travel an Hour or More](commute-time-95747.md) — source: <https://www.aptologia.com/us/studies/commute-time/95747>
+- [Commute Time in ZIP Code 96717 (Hauula, HI): 31.5% Travel an Hour or More](commute-time-96717.md) — source: <https://www.aptologia.com/us/studies/commute-time/96717>
+- [Commute Time in ZIP Code 96738 (Waikoloa, HI): 0.8% Travel an Hour or More](commute-time-96738.md) — source: <https://www.aptologia.com/us/studies/commute-time/96738>
+- [Commute Time in ZIP Code 96754 (Kilauea, HI): 7.1% Travel an Hour or More](commute-time-96754.md) — source: <https://www.aptologia.com/us/studies/commute-time/96754>
+- [Commute Time in ZIP Code 96777 (Pahala, HI): 34.5% Travel an Hour or More](commute-time-96777.md) — source: <https://www.aptologia.com/us/studies/commute-time/96777>
+- [Commute Time in ZIP Code 96793 (Wailuku, HI): 4.5% Travel an Hour or More](commute-time-96793.md) — source: <https://www.aptologia.com/us/studies/commute-time/96793>
+- [Commute Time in ZIP Code 96822 (Honolulu, HI): 4.2% Travel an Hour or More](commute-time-96822.md) — source: <https://www.aptologia.com/us/studies/commute-time/96822>
+- [Commute Time in ZIP Code 97015 (Clackamas, OR): 4.0% Travel an Hour or More](commute-time-97015.md) — source: <https://www.aptologia.com/us/studies/commute-time/97015>
+- [Commute Time in ZIP Code 97116 (Forest Grove, OR): 9.0% Travel an Hour or More](commute-time-97116.md) — source: <https://www.aptologia.com/us/studies/commute-time/97116>
+- [Commute Time in ZIP Code 97213 (Portland, OR): 2.9% Travel an Hour or More](commute-time-97213.md) — source: <https://www.aptologia.com/us/studies/commute-time/97213>
+- [Commute Time in ZIP Code 97236 (Portland, OR): 7.3% Travel an Hour or More](commute-time-97236.md) — source: <https://www.aptologia.com/us/studies/commute-time/97236>
+- [Commute Time in ZIP Code 97330 (Corvallis, OR): 3.2% Travel an Hour or More](commute-time-97330.md) — source: <https://www.aptologia.com/us/studies/commute-time/97330>
+- [Commute Time in ZIP Code 97501 (Medford, OR): 3.9% Travel an Hour or More](commute-time-97501.md) — source: <https://www.aptologia.com/us/studies/commute-time/97501>
+- [Commute Time in ZIP Code 97756 (Redmond, OR): 2.6% Travel an Hour or More](commute-time-97756.md) — source: <https://www.aptologia.com/us/studies/commute-time/97756>
+- [Commute Time in ZIP Code 98031 (Kent, WA): 13.1% Travel an Hour or More](commute-time-98031.md) — source: <https://www.aptologia.com/us/studies/commute-time/98031>
+- [Commute Time in ZIP Code 98092 (Auburn, WA): 16.0% Travel an Hour or More](commute-time-98092.md) — source: <https://www.aptologia.com/us/studies/commute-time/98092>
+- [Commute Time in ZIP Code 98168 (Seattle, WA): 5.8% Travel an Hour or More](commute-time-98168.md) — source: <https://www.aptologia.com/us/studies/commute-time/98168>
+- [Commute Time in ZIP Code 98312 (Bremerton, WA): 9.9% Travel an Hour or More](commute-time-98312.md) — source: <https://www.aptologia.com/us/studies/commute-time/98312>
+- [Commute Time in ZIP Code 98584 (Shelton, WA): 15.6% Travel an Hour or More](commute-time-98584.md) — source: <https://www.aptologia.com/us/studies/commute-time/98584>
+- [Commute Time in ZIP Code 98926 (Ellensburg, WA): 8.5% Travel an Hour or More](commute-time-98926.md) — source: <https://www.aptologia.com/us/studies/commute-time/98926>
+- [Commute Time in ZIP Code 99503 (Anchorage, AK): 4.5% Travel an Hour or More](commute-time-99503.md) — source: <https://www.aptologia.com/us/studies/commute-time/99503>
+- [Commute Time in ZIP Code 99559 (Bethel, AK): 0.0% Travel an Hour or More](commute-time-99559.md) — source: <https://www.aptologia.com/us/studies/commute-time/99559>
+- [Commute Time in ZIP Code 99645 (Palmer, AK): 13.5% Travel an Hour or More](commute-time-99645.md) — source: <https://www.aptologia.com/us/studies/commute-time/99645>
+- [Commute Time in ZIP Code 99694 (Houston, AK): 29.8% Travel an Hour or More](commute-time-99694.md) — source: <https://www.aptologia.com/us/studies/commute-time/99694>
+- [Commute Time in ZIP Code 99762 (Nome, AK): 0.0% Travel an Hour or More](commute-time-99762.md) — source: <https://www.aptologia.com/us/studies/commute-time/99762>
+- [Commute Time in Abbeville County, SC: 5.9% Travel an Hour or More](commute-time-abbeville-county-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/abbeville-county-sc>
+- [Commute Time in Ada, OK: 2.7% Travel an Hour or More](commute-time-ada-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/ada-ok>
+- [Commute Time in Adams County, NE: 2.3% Travel an Hour or More](commute-time-adams-county-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/adams-county-ne>
+- [Commute Time in Agawam Town, MA: 4.0% Travel an Hour or More](commute-time-agawam-town-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/agawam-town-ma>
+- [Commute Time in Alafaya, FL: 9.2% Travel an Hour or More](commute-time-alafaya-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/alafaya-fl>
+- [Commute Time in Albertville, AL: 7.6% Travel an Hour or More](commute-time-albertville-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/albertville-al>
+- [Commute Time in Alexandria city, VA: 7.3% Travel an Hour or More](commute-time-alexandria-city-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/alexandria-city-va>
+- [Commute Time in Alleghany County, VA: 7.9% Travel an Hour or More](commute-time-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/alleghany-county-va>
+- [Commute Time in Alliance, NE: 3.0% Travel an Hour or More](commute-time-alliance-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/alliance-ne>
+- [Commute Time in Amarillo, TX: 5.7% Travel an Hour or More](commute-time-amarillo-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/amarillo-tx>
+- [Commute Time in Anaheim, CA: 8.2% Travel an Hour or More](commute-time-anaheim-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/anaheim-ca>
+- [Commute Time in Andover, MN: 3.6% Travel an Hour or More](commute-time-andover-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/andover-mn>
+- [Commute Time in Anne Arundel County, MD: 10.8% Travel an Hour or More](commute-time-anne-arundel-county-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/anne-arundel-county-md>
+- [Commute Time in Apex, NC: 5.3% Travel an Hour or More](commute-time-apex-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/apex-nc>
+- [Commute Time in Archuleta County, CO: 10.8% Travel an Hour or More](commute-time-archuleta-county-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/archuleta-county-co>
+- [Commute Time in Arlington, TN: 2.1% Travel an Hour or More](commute-time-arlington-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/arlington-tn>
+- [Commute Time in Ascension Parish, LA: 10.9% Travel an Hour or More](commute-time-ascension-parish-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/ascension-parish-la>
+- [Commute Time in Ashley County, AR: 11.8% Travel an Hour or More](commute-time-ashley-county-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/ashley-county-ar>
+- [Commute Time in Atchison County, MO: 5.7% Travel an Hour or More](commute-time-atchison-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/atchison-county-mo>
+- [Commute Time in Attala County, MS: 18.5% Travel an Hour or More](commute-time-attala-county-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/attala-county-ms>
+- [Commute Time in Auglaize County, OH: 3.2% Travel an Hour or More](commute-time-auglaize-county-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/auglaize-county-oh>
+- [Commute Time in Austin County, TX: 15.3% Travel an Hour or More](commute-time-austin-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/austin-county-tx>
+- [Commute Time in Avoyelles Parish, LA: 20.0% Travel an Hour or More](commute-time-avoyelles-parish-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/avoyelles-parish-la>
+- [Commute Time in Baker, LA: 2.6% Travel an Hour or More](commute-time-baker-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/baker-la>
+- [Commute Time in Baltimore, MD: 10.3% Travel an Hour or More](commute-time-baltimore-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/baltimore-md>
+- [Commute Time in Barbour County, WV: 14.6% Travel an Hour or More](commute-time-barbour-county-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/barbour-county-wv>
+- [Commute Time in Barron County, WI: 6.7% Travel an Hour or More](commute-time-barron-county-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/barron-county-wi>
+- [Commute Time in Basehor, KS: 3.2% Travel an Hour or More](commute-time-basehor-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/basehor-ks>
+- [Commute Time in Battlement Mesa, CO: 25.8% Travel an Hour or More](commute-time-battlement-mesa-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/battlement-mesa-co>
+- [Commute Time in Bayou Blue, LA: 11.4% Travel an Hour or More](commute-time-bayou-blue-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/bayou-blue-la>
+- [Commute Time in Beauregard Parish, LA: 14.3% Travel an Hour or More](commute-time-beauregard-parish-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/beauregard-parish-la>
+- [Commute Time in Bedford County, PA: 8.9% Travel an Hour or More](commute-time-bedford-county-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/bedford-county-pa>
+- [Commute Time in Belknap County, NH: 8.5% Travel an Hour or More](commute-time-belknap-county-nh.md) — source: <https://www.aptologia.com/us/studies/commute-time/belknap-county-nh>
+- [Commute Time in Bellingham, WA: 4.0% Travel an Hour or More](commute-time-bellingham-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/bellingham-wa>
+- [Commute Time in Bennington County, VT: 5.3% Travel an Hour or More](commute-time-bennington-county-vt.md) — source: <https://www.aptologia.com/us/studies/commute-time/bennington-county-vt>
+- [Commute Time in Benton County, MO: 13.7% Travel an Hour or More](commute-time-benton-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/benton-county-mo>
+- [Commute Time in Bergenfield, NJ: 16.3% Travel an Hour or More](commute-time-bergenfield-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/bergenfield-nj>
+- [Commute Time in Bertie County, NC: 8.1% Travel an Hour or More](commute-time-bertie-county-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/bertie-county-nc>
+- [Commute Time in Beulah, ND: 2.9% Travel an Hour or More](commute-time-beulah-nd.md) — source: <https://www.aptologia.com/us/studies/commute-time/beulah-nd>
+- [Commute Time in Bigfork, MT: 4.5% Travel an Hour or More](commute-time-bigfork-mt.md) — source: <https://www.aptologia.com/us/studies/commute-time/bigfork-mt>
+- [Commute Time in Black Hawk County, IA: 2.6% Travel an Hour or More](commute-time-black-hawk-county-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/black-hawk-county-ia>
+- [Commute Time in Blair County, PA: 3.8% Travel an Hour or More](commute-time-blair-county-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/blair-county-pa>
+- [Commute Time in Bloomingdale, TN: 14.6% Travel an Hour or More](commute-time-bloomingdale-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/bloomingdale-tn>
+- [Commute Time in Boca Raton, FL: 4.3% Travel an Hour or More](commute-time-boca-raton-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/boca-raton-fl>
+- [Commute Time in Bondurant, IA: 1.4% Travel an Hour or More](commute-time-bondurant-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/bondurant-ia>
+- [Commute Time in Boone County, MO: 3.1% Travel an Hour or More](commute-time-boone-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/boone-county-mo>
+- [Commute Time in Boston, MA: 10.8% Travel an Hour or More](commute-time-boston-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/boston-ma>
+- [Commute Time in Bowie, MD: 17.0% Travel an Hour or More](commute-time-bowie-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/bowie-md>
+- [Commute Time in Bracken County, KY: 22.9% Travel an Hour or More](commute-time-bracken-county-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/bracken-county-ky>
+- [Commute Time in Brandywine, MD: 26.9% Travel an Hour or More](commute-time-brandywine-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/brandywine-md>
+- [Commute Time in Bremerton, WA: 10.9% Travel an Hour or More](commute-time-bremerton-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/bremerton-wa>
+- [Commute Time in Bridgewater, VA: 1.0% Travel an Hour or More](commute-time-bridgewater-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/bridgewater-va>
+- [Commute Time in Bristol, CT: 4.2% Travel an Hour or More](commute-time-bristol-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/bristol-ct>
+- [Commute Time in Brooke County, WV: 6.5% Travel an Hour or More](commute-time-brooke-county-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/brooke-county-wv>
+- [Commute Time in Brooks County, TX: 4.7% Travel an Hour or More](commute-time-brooks-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/brooks-county-tx>
+- [Commute Time in Brown County, NE: 3.0% Travel an Hour or More](commute-time-brown-county-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/brown-county-ne>
+- [Commute Time in Brunswick, MD: 28.7% Travel an Hour or More](commute-time-brunswick-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/brunswick-md>
+- [Commute Time in Buckhall, VA: 22.4% Travel an Hour or More](commute-time-buckhall-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/buckhall-va>
+- [Commute Time in Buffalo Grove, IL: 7.4% Travel an Hour or More](commute-time-buffalo-grove-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/buffalo-grove-il>
+- [Commute Time in Burien, WA: 7.6% Travel an Hour or More](commute-time-burien-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/burien-wa>
+- [Commute Time in Burlington, VT: 3.1% Travel an Hour or More](commute-time-burlington-vt.md) — source: <https://www.aptologia.com/us/studies/commute-time/burlington-vt>
+- [Commute Time in Butler County, MO: 7.3% Travel an Hour or More](commute-time-butler-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/butler-county-mo>
+- [Commute Time in Byrnes Mill, MO: 15.1% Travel an Hour or More](commute-time-byrnes-mill-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/byrnes-mill-mo>
+- [Commute Time in Caldwell County, MO: 18.0% Travel an Hour or More](commute-time-caldwell-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/caldwell-county-mo>
+- [Commute Time in Calhoun County, GA: 5.4% Travel an Hour or More](commute-time-calhoun-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/calhoun-county-ga>
+- [Commute Time in Calumet County, WI: 3.6% Travel an Hour or More](commute-time-calumet-county-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/calumet-county-wi>
+- [Commute Time in Camden County, MO: 5.4% Travel an Hour or More](commute-time-camden-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/camden-county-mo>
+- [Commute Time in Camp Swift, TX: 24.4% Travel an Hour or More](commute-time-camp-swift-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/camp-swift-tx>
+- [Commute Time in Cannon AFB, NM: 0.0% Travel an Hour or More](commute-time-cannon-afb-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/cannon-afb-nm>
+- [Commute Time in Cape Girardeau, MO: 3.0% Travel an Hour or More](commute-time-cape-girardeau-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/cape-girardeau-mo>
+- [Commute Time in Caribou, ME: 3.3% Travel an Hour or More](commute-time-caribou-me.md) — source: <https://www.aptologia.com/us/studies/commute-time/caribou-me>
+- [Commute Time in Caroline County, MD: 15.6% Travel an Hour or More](commute-time-caroline-county-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/caroline-county-md>
+- [Commute Time in Carroll County, MO: 10.8% Travel an Hour or More](commute-time-carroll-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/carroll-county-mo>
+- [Commute Time in Carter County, KY: 8.4% Travel an Hour or More](commute-time-carter-county-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/carter-county-ky>
+- [Commute Time in Casa Grande, AZ: 7.9% Travel an Hour or More](commute-time-casa-grande-az.md) — source: <https://www.aptologia.com/us/studies/commute-time/casa-grande-az>
+- [Commute Time in Cass County, MO: 6.8% Travel an Hour or More](commute-time-cass-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/cass-county-mo>
+- [Commute Time in Catawba County, NC: 6.2% Travel an Hour or More](commute-time-catawba-county-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/catawba-county-nc>
+- [Commute Time in Cayuga Heights, NY: 1.0% Travel an Hour or More](commute-time-cayuga-heights-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/cayuga-heights-ny>
+- [Commute Time in Cedar Rapids, IA: 4.3% Travel an Hour or More](commute-time-cedar-rapids-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/cedar-rapids-ia>
+- [Commute Time in Central Point, OR: 2.1% Travel an Hour or More](commute-time-central-point-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/central-point-or>
+- [Commute Time in Chamblee, GA: 6.6% Travel an Hour or More](commute-time-chamblee-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/chamblee-ga>
+- [Commute Time in Chappaqua, NY: 33.6% Travel an Hour or More](commute-time-chappaqua-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/chappaqua-ny>
+- [Commute Time in Charlotte County, FL: 9.8% Travel an Hour or More](commute-time-charlotte-county-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/charlotte-county-fl>
+- [Commute Time in Chattahoochee County, GA: 0.7% Travel an Hour or More](commute-time-chattahoochee-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/chattahoochee-county-ga>
+- [Commute Time in Chelan, WA: 0.6% Travel an Hour or More](commute-time-chelan-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/chelan-wa>
+- [Commute Time in Cherokee County, SC: 7.5% Travel an Hour or More](commute-time-cherokee-county-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/cherokee-county-sc>
+- [Commute Time in Chester, NY: 36.6% Travel an Hour or More](commute-time-chester-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/chester-ny>
+- [Commute Time in Chicago, IL: 13.4% Travel an Hour or More](commute-time-chicago-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/chicago-il>
+- [Commute Time in Chippewa County, MN: 4.7% Travel an Hour or More](commute-time-chippewa-county-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/chippewa-county-mn>
+- [Commute Time in Christian County, MO: 4.0% Travel an Hour or More](commute-time-christian-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/christian-county-mo>
+- [Commute Time in Circle Pines, MN: 0.6% Travel an Hour or More](commute-time-circle-pines-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/circle-pines-mn>
+- [Commute Time in Clarion County, PA: 8.8% Travel an Hour or More](commute-time-clarion-county-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/clarion-county-pa>
+- [Commute Time in Clark County, WI: 5.7% Travel an Hour or More](commute-time-clark-county-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/clark-county-wi>
+- [Commute Time in Clarksville, TN: 11.3% Travel an Hour or More](commute-time-clarksville-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/clarksville-tn>
+- [Commute Time in Clay County, MN: 3.6% Travel an Hour or More](commute-time-clay-county-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/clay-county-mn>
+- [Commute Time in Clayton, DE: 6.9% Travel an Hour or More](commute-time-clayton-de.md) — source: <https://www.aptologia.com/us/studies/commute-time/clayton-de>
+- [Commute Time in Cleburne County, AL: 17.1% Travel an Hour or More](commute-time-cleburne-county-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/cleburne-county-al>
+- [Commute Time in Cleveland, OH: 4.1% Travel an Hour or More](commute-time-cleveland-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/cleveland-oh>
+- [Commute Time in Clinton County, NY: 5.6% Travel an Hour or More](commute-time-clinton-county-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/clinton-county-ny>
+- [Commute Time in Clovis, CA: 5.4% Travel an Hour or More](commute-time-clovis-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/clovis-ca>
+- [Commute Time in Codington County, SD: 2.1% Travel an Hour or More](commute-time-codington-county-sd.md) — source: <https://www.aptologia.com/us/studies/commute-time/codington-county-sd>
+- [Commute Time in Cole County, MO: 2.5% Travel an Hour or More](commute-time-cole-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/cole-county-mo>
+- [Commute Time in Collin County, TX: 8.1% Travel an Hour or More](commute-time-collin-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/collin-county-tx>
+- [Commute Time in Columbia County, GA: 5.4% Travel an Hour or More](commute-time-columbia-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/columbia-county-ga>
+- [Commute Time in Columbia, TN: 10.9% Travel an Hour or More](commute-time-columbia-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/columbia-tn>
+- [Commute Time in Colville, WA: 1.4% Travel an Hour or More](commute-time-colville-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/colville-wa>
+- [Commute Time in Concord, NC: 6.4% Travel an Hour or More](commute-time-concord-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/concord-nc>
+- [Commute Time in Conway, NH: 1.3% Travel an Hour or More](commute-time-conway-nh.md) — source: <https://www.aptologia.com/us/studies/commute-time/conway-nh>
+- [Commute Time in Coos County, OR: 4.1% Travel an Hour or More](commute-time-coos-county-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/coos-county-or>
+- [Commute Time in Cornelius, NC: 4.8% Travel an Hour or More](commute-time-cornelius-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/cornelius-nc>
+- [Commute Time in Costilla County, CO: 6.7% Travel an Hour or More](commute-time-costilla-county-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/costilla-county-co>
+- [Commute Time in Covington County, AL: 11.0% Travel an Hour or More](commute-time-covington-county-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/covington-county-al>
+- [Commute Time in Craighead County, AR: 4.9% Travel an Hour or More](commute-time-craighead-county-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/craighead-county-ar>
+- [Commute Time in Crawford County, OH: 8.2% Travel an Hour or More](commute-time-crawford-county-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/crawford-county-oh>
+- [Commute Time in Creve Coeur, IL: 0.8% Travel an Hour or More](commute-time-creve-coeur-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/creve-coeur-il>
+- [Commute Time in Cross County, AR: 11.8% Travel an Hour or More](commute-time-cross-county-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/cross-county-ar>
+- [Commute Time in Crystal, MN: 2.7% Travel an Hour or More](commute-time-crystal-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/crystal-mn>
+- [Commute Time in Cumberland County, ME: 5.2% Travel an Hour or More](commute-time-cumberland-county-me.md) — source: <https://www.aptologia.com/us/studies/commute-time/cumberland-county-me>
+- [Commute Time in Cushing, OK: 4.9% Travel an Hour or More](commute-time-cushing-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/cushing-ok>
+- [Commute Time in Cynthiana, KY: 9.8% Travel an Hour or More](commute-time-cynthiana-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/cynthiana-ky>
+- [Commute Time in Daleville, VA: 1.5% Travel an Hour or More](commute-time-daleville-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/daleville-va>
+- [Commute Time in Danbury, CT: 14.5% Travel an Hour or More](commute-time-danbury-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/danbury-ct>
+- [Commute Time in Darlington County, SC: 4.4% Travel an Hour or More](commute-time-darlington-county-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/darlington-county-sc>
+- [Commute Time in Davis County, UT: 4.1% Travel an Hour or More](commute-time-davis-county-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/davis-county-ut>
+- [Commute Time in Dayton, OR: 14.8% Travel an Hour or More](commute-time-dayton-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/dayton-or>
+- [Commute Time in Dearborn Heights, MI: 4.0% Travel an Hour or More](commute-time-dearborn-heights-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/dearborn-heights-mi>
+- [Commute Time in Deer Lodge County, MT: 4.5% Travel an Hour or More](commute-time-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/commute-time/deer-lodge-county-mt>
+- [Commute Time in DeKalb, IL: 7.9% Travel an Hour or More](commute-time-dekalb-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/dekalb-il>
+- [Commute Time in Delray Beach, FL: 5.4% Travel an Hour or More](commute-time-delray-beach-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/delray-beach-fl>
+- [Commute Time in Denton, TX: 5.3% Travel an Hour or More](commute-time-denton-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/denton-tx>
+- [Commute Time in Des Plaines, IL: 9.0% Travel an Hour or More](commute-time-des-plaines-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/des-plaines-il>
+- [Commute Time in Dewey County, OK: 4.8% Travel an Hour or More](commute-time-dewey-county-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/dewey-county-ok>
+- [Commute Time in Dickinson County, IA: 2.7% Travel an Hour or More](commute-time-dickinson-county-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/dickinson-county-ia>
+- [Commute Time in Divide County, ND: 9.7% Travel an Hour or More](commute-time-divide-county-nd.md) — source: <https://www.aptologia.com/us/studies/commute-time/divide-county-nd>
+- [Commute Time in Doña Ana County, NM: 6.6% Travel an Hour or More](commute-time-dona-ana-county-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/dona-ana-county-nm>
+- [Commute Time in Douglas County, GA: 15.6% Travel an Hour or More](commute-time-douglas-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/douglas-county-ga>
+- [Commute Time in Douglass Hills, KY: 0.5% Travel an Hour or More](commute-time-douglass-hills-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/douglass-hills-ky>
+- [Commute Time in Driggs, ID: 18.2% Travel an Hour or More](commute-time-driggs-id.md) — source: <https://www.aptologia.com/us/studies/commute-time/driggs-id>
+- [Commute Time in Dumas, AR: 10.2% Travel an Hour or More](commute-time-dumas-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/dumas-ar>
+- [Commute Time in DuPage County, IL: 9.8% Travel an Hour or More](commute-time-dupage-county-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/dupage-county-il>
+- [Commute Time in Duval County, TX: 13.3% Travel an Hour or More](commute-time-duval-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/duval-county-tx>
+- [Commute Time in East Alton, IL: 0.6% Travel an Hour or More](commute-time-east-alton-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/east-alton-il>
+- [Commute Time in East Hills, NY: 39.9% Travel an Hour or More](commute-time-east-hills-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/east-hills-ny>
+- [Commute Time in East Village, CT: 16.6% Travel an Hour or More](commute-time-east-village-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/east-village-ct>
+- [Commute Time in Ector County, TX: 8.3% Travel an Hour or More](commute-time-ector-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/ector-county-tx>
+- [Commute Time in Edina, MN: 2.8% Travel an Hour or More](commute-time-edina-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/edina-mn>
+- [Commute Time in Effingham County, IL: 4.5% Travel an Hour or More](commute-time-effingham-county-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/effingham-county-il>
+- [Commute Time in El Reno, OK: 4.1% Travel an Hour or More](commute-time-el-reno-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/el-reno-ok>
+- [Commute Time in Elizabethtown, NC: 0.0% Travel an Hour or More](commute-time-elizabethtown-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/elizabethtown-nc>
+- [Commute Time in Elko County, NV: 19.5% Travel an Hour or More](commute-time-elko-county-nv.md) — source: <https://www.aptologia.com/us/studies/commute-time/elko-county-nv>
+- [Commute Time in Elmhurst, IL: 12.5% Travel an Hour or More](commute-time-elmhurst-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/elmhurst-il>
+- [Commute Time in Emanuel County, GA: 17.7% Travel an Hour or More](commute-time-emanuel-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/emanuel-county-ga>
+- [Commute Time in Enid, OK: 4.8% Travel an Hour or More](commute-time-enid-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/enid-ok>
+- [Commute Time in Erlanger, KY: 5.2% Travel an Hour or More](commute-time-erlanger-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/erlanger-ky>
+- [Commute Time in Essex County, VT: 9.6% Travel an Hour or More](commute-time-essex-county-vt.md) — source: <https://www.aptologia.com/us/studies/commute-time/essex-county-vt>
+- [Commute Time in Eufaula, AL: 10.8% Travel an Hour or More](commute-time-eufaula-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/eufaula-al>
+- [Commute Time in Evansville, WI: 1.3% Travel an Hour or More](commute-time-evansville-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/evansville-wi>
+- [Commute Time in Fair Lawn, NJ: 17.4% Travel an Hour or More](commute-time-fair-lawn-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/fair-lawn-nj>
+- [Commute Time in Fairfield County, OH: 6.7% Travel an Hour or More](commute-time-fairfield-county-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/fairfield-county-oh>
+- [Commute Time in Fall River County, SD: 7.5% Travel an Hour or More](commute-time-fall-river-county-sd.md) — source: <https://www.aptologia.com/us/studies/commute-time/fall-river-county-sd>
+- [Commute Time in Faribault, MN: 5.7% Travel an Hour or More](commute-time-faribault-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/faribault-mn>
+- [Commute Time in Farragut, TN: 3.1% Travel an Hour or More](commute-time-farragut-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/farragut-tn>
+- [Commute Time in Fayette County, PA: 9.8% Travel an Hour or More](commute-time-fayette-county-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/fayette-county-pa>
+- [Commute Time in Fergus County, MT: 5.7% Travel an Hour or More](commute-time-fergus-county-mt.md) — source: <https://www.aptologia.com/us/studies/commute-time/fergus-county-mt>
+- [Commute Time in Fishers, IN: 3.8% Travel an Hour or More](commute-time-fishers-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/fishers-in>
+- [Commute Time in Florence, AL: 7.6% Travel an Hour or More](commute-time-florence-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/florence-al>
+- [Commute Time in Floyd County, GA: 6.5% Travel an Hour or More](commute-time-floyd-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/floyd-county-ga>
