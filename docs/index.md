@@ -1,3 +1,303 @@
 # Aptologia U.S. Local Data Studies
 
 Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](https://www.aptologia.com/us/studies).
+- [Age Distribution in De Queen, AR: 11.9% Are 65 or Older](age-distribution-de-queen-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/de-queen-ar>
+- [Age Distribution in Decatur County, IA: 21.1% Are 65 or Older](age-distribution-decatur-county-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/decatur-county-ia>
+- [Age Distribution in Defiance County, OH: 20.2% Are 65 or Older](age-distribution-defiance-county-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/defiance-county-oh>
+- [Age Distribution in Delaware County, IA: 21.6% Are 65 or Older](age-distribution-delaware-county-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/delaware-county-ia>
+- [Age Distribution in Delta County, TX: 20.4% Are 65 or Older](age-distribution-delta-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/delta-county-tx>
+- [Age Distribution in Denver, CO: 12.5% Are 65 or Older](age-distribution-denver-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/denver-co>
+- [Age Distribution in Deschutes County, OR: 21.3% Are 65 or Older](age-distribution-deschutes-county-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/deschutes-county-or>
+- [Age Distribution in DeWitt County, TX: 20.3% Are 65 or Older](age-distribution-dewitt-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/dewitt-county-tx>
+- [Age Distribution in Dickson, TN: 14.3% Are 65 or Older](age-distribution-dickson-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/dickson-tn>
+- [Age Distribution in Dixon County, NE: 22.1% Are 65 or Older](age-distribution-dixon-county-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/dixon-county-ne>
+- [Age Distribution in Door County, WI: 32.4% Are 65 or Older](age-distribution-door-county-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/door-county-wi>
+- [Age Distribution in Douglas County, KS: 13.9% Are 65 or Older](age-distribution-douglas-county-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/douglas-county-ks>
+- [Age Distribution in Douglasville, GA: 11.4% Are 65 or Older](age-distribution-douglasville-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/douglasville-ga>
+- [Age Distribution in Drexel Heights, AZ: 18.0% Are 65 or Older](age-distribution-drexel-heights-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/drexel-heights-az>
+- [Age Distribution in Dunbar, WV: 22.3% Are 65 or Older](age-distribution-dunbar-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/dunbar-wv>
+- [Age Distribution in DuPage County, IL: 17.3% Are 65 or Older](age-distribution-dupage-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/dupage-county-il>
+- [Age Distribution in Dyersburg, TN: 19.2% Are 65 or Older](age-distribution-dyersburg-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/dyersburg-tn>
+- [Age Distribution in East Barre, VT: 9.5% Are 65 or Older](age-distribution-east-barre-vt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/east-barre-vt>
+- [Age Distribution in East Hartford, CT: 14.8% Are 65 or Older](age-distribution-east-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/east-hartford-ct>
+- [Age Distribution in East Providence, RI: 20.8% Are 65 or Older](age-distribution-east-providence-ri.md) — source: <https://www.aptologia.com/us/studies/age-distribution/east-providence-ri>
+- [Age Distribution in Eau Claire County, WI: 17.0% Are 65 or Older](age-distribution-eau-claire-county-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/eau-claire-county-wi>
+- [Age Distribution in Edgemoor, DE: 15.5% Are 65 or Older](age-distribution-edgemoor-de.md) — source: <https://www.aptologia.com/us/studies/age-distribution/edgemoor-de>
+- [Age Distribution in Edmunds County, SD: 22.9% Are 65 or Older](age-distribution-edmunds-county-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/edmunds-county-sd>
+- [Age Distribution in El Dorado, KS: 17.4% Are 65 or Older](age-distribution-el-dorado-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/el-dorado-ks>
+- [Age Distribution in Elgin, IL: 13.5% Are 65 or Older](age-distribution-elgin-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/elgin-il>
+- [Age Distribution in Elk Point, SD: 17.7% Are 65 or Older](age-distribution-elk-point-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/elk-point-sd>
+- [Age Distribution in Ellicott City, MD: 18.5% Are 65 or Older](age-distribution-ellicott-city-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ellicott-city-md>
+- [Age Distribution in Elmont, NY: 16.2% Are 65 or Older](age-distribution-elmont-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/elmont-ny>
+- [Age Distribution in Emmet County, IA: 24.1% Are 65 or Older](age-distribution-emmet-county-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/emmet-county-ia>
+- [Age Distribution in Enterprise, AL: 15.0% Are 65 or Older](age-distribution-enterprise-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/enterprise-al>
+- [Age Distribution in Erlanger, KY: 15.8% Are 65 or Older](age-distribution-erlanger-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/erlanger-ky>
+- [Age Distribution in Essex Junction, VT: 14.9% Are 65 or Older](age-distribution-essex-junction-vt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/essex-junction-vt>
+- [Age Distribution in Eufaula, AL: 20.5% Are 65 or Older](age-distribution-eufaula-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/eufaula-al>
+- [Age Distribution in Evansville, WY: 8.3% Are 65 or Older](age-distribution-evansville-wy.md) — source: <https://www.aptologia.com/us/studies/age-distribution/evansville-wy>
+- [Age Distribution in Fairbanks, AK: 11.9% Are 65 or Older](age-distribution-fairbanks-ak.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fairbanks-ak>
+- [Age Distribution in Fairfield County, SC: 24.0% Are 65 or Older](age-distribution-fairfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fairfield-county-sc>
+- [Age Distribution in Fall River County, SD: 32.8% Are 65 or Older](age-distribution-fall-river-county-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fall-river-county-sd>
+- [Age Distribution in Fannin County, TX: 18.1% Are 65 or Older](age-distribution-fannin-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fannin-county-tx>
+- [Age Distribution in Farmington, NM: 16.6% Are 65 or Older](age-distribution-farmington-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/farmington-nm>
+- [Age Distribution in Fayette County, OH: 17.9% Are 65 or Older](age-distribution-fayette-county-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fayette-county-oh>
+- [Age Distribution in Federal Way, WA: 15.0% Are 65 or Older](age-distribution-federal-way-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/federal-way-wa>
+- [Age Distribution in Fillmore County, NE: 23.8% Are 65 or Older](age-distribution-fillmore-county-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fillmore-county-ne>
+- [Age Distribution in Flandreau, SD: 22.1% Are 65 or Older](age-distribution-flandreau-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/flandreau-sd>
+- [Age Distribution in Florence, SC: 17.8% Are 65 or Older](age-distribution-florence-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/florence-sc>
+- [Age Distribution in Fluvanna County, VA: 21.7% Are 65 or Older](age-distribution-fluvanna-county-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fluvanna-county-va>
+- [Age Distribution in Forest County, PA: 25.0% Are 65 or Older](age-distribution-forest-county-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/forest-county-pa>
+- [Age Distribution in Fort Belvoir, VA: 0.1% Are 65 or Older](age-distribution-fort-belvoir-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fort-belvoir-va>
+- [Age Distribution in Fort Hood, TX: 0.8% Are 65 or Older](age-distribution-fort-hood-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fort-hood-tx>
+- [Age Distribution in Fort Mill, SC: 12.5% Are 65 or Older](age-distribution-fort-mill-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fort-mill-sc>
+- [Age Distribution in Fort Stewart, GA: 0.1% Are 65 or Older](age-distribution-fort-stewart-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fort-stewart-ga>
+- [Age Distribution in Fountain Hills, AZ: 40.7% Are 65 or Older](age-distribution-fountain-hills-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fountain-hills-az>
+- [Age Distribution in Frankfort, KY: 16.0% Are 65 or Older](age-distribution-frankfort-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/frankfort-ky>
+- [Age Distribution in Franklin County, KY: 18.7% Are 65 or Older](age-distribution-franklin-county-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/franklin-county-ky>
+- [Age Distribution in Franklin County, VA: 24.6% Are 65 or Older](age-distribution-franklin-county-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/franklin-county-va>
+- [Age Distribution in Frederica, DE: 19.3% Are 65 or Older](age-distribution-frederica-de.md) — source: <https://www.aptologia.com/us/studies/age-distribution/frederica-de>
+- [Age Distribution in Freeport, NY: 15.1% Are 65 or Older](age-distribution-freeport-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/freeport-ny>
+- [Age Distribution in Friendship Heights Village, MD: 32.3% Are 65 or Older](age-distribution-friendship-heights-village-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/friendship-heights-village-md>
+- [Age Distribution in Fulton County, IL: 21.5% Are 65 or Older](age-distribution-fulton-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/fulton-county-il>
+- [Age Distribution in Gadsden County, FL: 19.9% Are 65 or Older](age-distribution-gadsden-county-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/gadsden-county-fl>
+- [Age Distribution in Gallatin County, IL: 25.3% Are 65 or Older](age-distribution-gallatin-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/gallatin-county-il>
+- [Age Distribution in Garden County, NE: 29.6% Are 65 or Older](age-distribution-garden-county-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/garden-county-ne>
+- [Age Distribution in Garfield County, OK: 16.7% Are 65 or Older](age-distribution-garfield-county-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/garfield-county-ok>
+- [Age Distribution in Garvin County, OK: 18.1% Are 65 or Older](age-distribution-garvin-county-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/garvin-county-ok>
+- [Age Distribution in Genesee, CO: 32.3% Are 65 or Older](age-distribution-genesee-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/genesee-co>
+- [Age Distribution in Georgetown, DE: 18.7% Are 65 or Older](age-distribution-georgetown-de.md) — source: <https://www.aptologia.com/us/studies/age-distribution/georgetown-de>
+- [Age Distribution in Gibson County, TN: 17.5% Are 65 or Older](age-distribution-gibson-county-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/gibson-county-tn>
+- [Age Distribution in Gilpin County, CO: 22.3% Are 65 or Older](age-distribution-gilpin-county-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/gilpin-county-co>
+- [Age Distribution in Glassboro, NJ: 13.3% Are 65 or Older](age-distribution-glassboro-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/glassboro-nj>
+- [Age Distribution in Glenrock, WY: 15.4% Are 65 or Older](age-distribution-glenrock-wy.md) — source: <https://www.aptologia.com/us/studies/age-distribution/glenrock-wy>
+- [Age Distribution in Gold Canyon, AZ: 54.3% Are 65 or Older](age-distribution-gold-canyon-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/gold-canyon-az>
+- [Age Distribution in Goochland County, VA: 25.1% Are 65 or Older](age-distribution-goochland-county-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/goochland-county-va>
+- [Age Distribution in Gorham, ME: 16.9% Are 65 or Older](age-distribution-gorham-me.md) — source: <https://www.aptologia.com/us/studies/age-distribution/gorham-me>
+- [Age Distribution in Grafton, ND: 22.7% Are 65 or Older](age-distribution-grafton-nd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/grafton-nd>
+- [Age Distribution in Grand County, UT: 20.1% Are 65 or Older](age-distribution-grand-county-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/grand-county-ut>
+- [Age Distribution in Granger, IA: 9.1% Are 65 or Older](age-distribution-granger-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/granger-ia>
+- [Age Distribution in Grant County, NM: 30.3% Are 65 or Older](age-distribution-grant-county-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/grant-county-nm>
+- [Age Distribution in Granville County, NC: 17.7% Are 65 or Older](age-distribution-granville-county-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/granville-county-nc>
+- [Age Distribution in Great Falls, MT: 20.0% Are 65 or Older](age-distribution-great-falls-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/great-falls-mt>
+- [Age Distribution in Green Lake, WI: 36.6% Are 65 or Older](age-distribution-green-lake-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/green-lake-wi>
+- [Age Distribution in Greene County, IL: 20.8% Are 65 or Older](age-distribution-greene-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/greene-county-il>
+- [Age Distribution in Greenfield, IN: 19.6% Are 65 or Older](age-distribution-greenfield-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/greenfield-in>
+- [Age Distribution in Greenville, SC: 15.1% Are 65 or Older](age-distribution-greenville-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/greenville-sc>
+- [Age Distribution in Greer, SC: 13.1% Are 65 or Older](age-distribution-greer-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/greer-sc>
+- [Age Distribution in Griggs County, ND: 29.7% Are 65 or Older](age-distribution-griggs-county-nd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/griggs-county-nd>
+- [Age Distribution in Grundy County, TN: 20.7% Are 65 or Older](age-distribution-grundy-county-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/grundy-county-tn>
+- [Age Distribution in Guthrie, OK: 20.4% Are 65 or Older](age-distribution-guthrie-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/guthrie-ok>
+- [Age Distribution in Hainesville, IL: 8.1% Are 65 or Older](age-distribution-hainesville-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hainesville-il>
+- [Age Distribution in Hamblen County, TN: 17.9% Are 65 or Older](age-distribution-hamblen-county-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hamblen-county-tn>
+- [Age Distribution in Hamilton, MT: 34.3% Are 65 or Older](age-distribution-hamilton-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hamilton-mt>
+- [Age Distribution in Hampton County, SC: 19.7% Are 65 or Older](age-distribution-hampton-county-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hampton-county-sc>
+- [Age Distribution in Hancock County, MS: 22.6% Are 65 or Older](age-distribution-hancock-county-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hancock-county-ms>
+- [Age Distribution in Hansford County, TX: 14.1% Are 65 or Older](age-distribution-hansford-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hansford-county-tx>
+- [Age Distribution in Hardin County, IL: 29.8% Are 65 or Older](age-distribution-hardin-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hardin-county-il>
+- [Age Distribution in Harlan County, KY: 19.5% Are 65 or Older](age-distribution-harlan-county-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/harlan-county-ky>
+- [Age Distribution in Harrington, DE: 13.2% Are 65 or Older](age-distribution-harrington-de.md) — source: <https://www.aptologia.com/us/studies/age-distribution/harrington-de>
+- [Age Distribution in Harrison County, MS: 16.6% Are 65 or Older](age-distribution-harrison-county-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/harrison-county-ms>
+- [Age Distribution in Hartford, CT: 12.2% Are 65 or Older](age-distribution-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hartford-ct>
+- [Age Distribution in Haskell County, TX: 22.7% Are 65 or Older](age-distribution-haskell-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/haskell-county-tx>
+- [Age Distribution in Hawaiian Ocean View, HI: 32.4% Are 65 or Older](age-distribution-hawaiian-ocean-view-hi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hawaiian-ocean-view-hi>
+- [Age Distribution in Hayward, CA: 14.4% Are 65 or Older](age-distribution-hayward-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hayward-ca>
+- [Age Distribution in Hebron, KY: 7.1% Are 65 or Older](age-distribution-hebron-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hebron-ky>
+- [Age Distribution in Helena West Side, MT: 10.2% Are 65 or Older](age-distribution-helena-west-side-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/helena-west-side-mt>
+- [Age Distribution in Henderson, KY: 18.8% Are 65 or Older](age-distribution-henderson-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/henderson-ky>
+- [Age Distribution in Henry County, IA: 20.2% Are 65 or Older](age-distribution-henry-county-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/henry-county-ia>
+- [Age Distribution in Hermann, MO: 32.5% Are 65 or Older](age-distribution-hermann-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hermann-mo>
+- [Age Distribution in Heyburn, ID: 11.4% Are 65 or Older](age-distribution-heyburn-id.md) — source: <https://www.aptologia.com/us/studies/age-distribution/heyburn-id>
+- [Age Distribution in Hidalgo County, TX: 11.7% Are 65 or Older](age-distribution-hidalgo-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hidalgo-county-tx>
+- [Age Distribution in Highlands Ranch, CO: 14.7% Are 65 or Older](age-distribution-highlands-ranch-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/highlands-ranch-co>
+- [Age Distribution in Hillsdale County, MI: 21.4% Are 65 or Older](age-distribution-hillsdale-county-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hillsdale-county-mi>
+- [Age Distribution in Hobart, IN: 15.1% Are 65 or Older](age-distribution-hobart-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hobart-in>
+- [Age Distribution in Holiday City-Berkeley, NJ: 68.9% Are 65 or Older](age-distribution-holiday-city-berkeley-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/holiday-city-berkeley-nj>
+- [Age Distribution in Holmes County, MS: 16.8% Are 65 or Older](age-distribution-holmes-county-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/holmes-county-ms>
+- [Age Distribution in Honolulu County, HI: 19.6% Are 65 or Older](age-distribution-honolulu-county-hi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/honolulu-county-hi>
+- [Age Distribution in Hopewell, VA: 15.1% Are 65 or Older](age-distribution-hopewell-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hopewell-va>
+- [Age Distribution in Hot Springs, AR: 24.8% Are 65 or Older](age-distribution-hot-springs-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hot-springs-ar>
+- [Age Distribution in Houston County, TN: 20.1% Are 65 or Older](age-distribution-houston-county-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/houston-county-tn>
+- [Age Distribution in Hubbard County, MN: 26.8% Are 65 or Older](age-distribution-hubbard-county-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hubbard-county-mn>
+- [Age Distribution in Humboldt County, NV: 16.5% Are 65 or Older](age-distribution-humboldt-county-nv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/humboldt-county-nv>
+- [Age Distribution in Huntley, IL: 34.1% Are 65 or Older](age-distribution-huntley-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/huntley-il>
+- [Age Distribution in Hutchinson, KS: 17.5% Are 65 or Older](age-distribution-hutchinson-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/hutchinson-ks>
+- [Age Distribution in Incline Village, NV: 21.8% Are 65 or Older](age-distribution-incline-village-nv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/incline-village-nv>
+- [Age Distribution in Indian Springs Village, AL: 28.5% Are 65 or Older](age-distribution-indian-springs-village-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/indian-springs-village-al>
+- [Age Distribution in Inver Grove Heights, MN: 17.9% Are 65 or Older](age-distribution-inver-grove-heights-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/inver-grove-heights-mn>
+- [Age Distribution in Iredell County, NC: 16.8% Are 65 or Older](age-distribution-iredell-county-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/iredell-county-nc>
+- [Age Distribution in Irving, TX: 8.7% Are 65 or Older](age-distribution-irving-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/irving-tx>
+- [Age Distribution in Itawamba County, MS: 17.5% Are 65 or Older](age-distribution-itawamba-county-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/itawamba-county-ms>
+- [Age Distribution in Jackson County, IL: 16.5% Are 65 or Older](age-distribution-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jackson-county-il>
+- [Age Distribution in Jackson County, SD: 12.4% Are 65 or Older](age-distribution-jackson-county-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jackson-county-sd>
+- [Age Distribution in Jacksonville, AR: 11.8% Are 65 or Older](age-distribution-jacksonville-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jacksonville-ar>
+- [Age Distribution in Jasper County, GA: 17.5% Are 65 or Older](age-distribution-jasper-county-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jasper-county-ga>
+- [Age Distribution in Jefferson City, MO: 17.5% Are 65 or Older](age-distribution-jefferson-city-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jefferson-city-mo>
+- [Age Distribution in Jefferson County, MO: 16.7% Are 65 or Older](age-distribution-jefferson-county-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jefferson-county-mo>
+- [Age Distribution in Jefferson County, WI: 18.5% Are 65 or Older](age-distribution-jefferson-county-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jefferson-county-wi>
+- [Age Distribution in Jennings, LA: 22.5% Are 65 or Older](age-distribution-jennings-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jennings-la>
+- [Age Distribution in Jo Daviess County, IL: 29.9% Are 65 or Older](age-distribution-jo-daviess-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jo-daviess-county-il>
+- [Age Distribution in Johnson County, NE: 18.7% Are 65 or Older](age-distribution-johnson-county-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/johnson-county-ne>
+- [Age Distribution in Jones County, GA: 18.0% Are 65 or Older](age-distribution-jones-county-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/jones-county-ga>
+- [Age Distribution in Judith Basin County, MT: 26.0% Are 65 or Older](age-distribution-judith-basin-county-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/judith-basin-county-mt>
+- [Age Distribution in Kailua CDP (Hawaii County), HI: 19.7% Are 65 or Older](age-distribution-kailua-cdp-hawaii-county-hi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kailua-cdp-hawaii-county-hi>
+- [Age Distribution in Kanabec County, MN: 22.1% Are 65 or Older](age-distribution-kanabec-county-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kanabec-county-mn>
+- [Age Distribution in Kapolei, HI: 11.2% Are 65 or Older](age-distribution-kapolei-hi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kapolei-hi>
+- [Age Distribution in Kearns metro township, UT: 8.4% Are 65 or Older](age-distribution-kearns-metro-township-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kearns-metro-township-ut>
+- [Age Distribution in Kendall County, TX: 20.4% Are 65 or Older](age-distribution-kendall-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kendall-county-tx>
+- [Age Distribution in Kenosha County, WI: 15.8% Are 65 or Older](age-distribution-kenosha-county-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kenosha-county-wi>
+- [Age Distribution in Kenton County, KY: 15.7% Are 65 or Older](age-distribution-kenton-county-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kenton-county-ky>
+- [Age Distribution in Ketchikan Gateway Borough, AK: 17.7% Are 65 or Older](age-distribution-ketchikan-gateway-borough-ak.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ketchikan-gateway-borough-ak>
+- [Age Distribution in Killeen, TX: 8.4% Are 65 or Older](age-distribution-killeen-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/killeen-tx>
+- [Age Distribution in King County, WA: 14.0% Are 65 or Older](age-distribution-king-county-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/king-county-wa>
+- [Age Distribution in Kingsbury, NV: 28.9% Are 65 or Older](age-distribution-kingsbury-nv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kingsbury-nv>
+- [Age Distribution in Kirksville, MO: 12.9% Are 65 or Older](age-distribution-kirksville-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kirksville-mo>
+- [Age Distribution in Klamath Falls, OR: 14.8% Are 65 or Older](age-distribution-klamath-falls-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/klamath-falls-or>
+- [Age Distribution in Knox County, OH: 19.2% Are 65 or Older](age-distribution-knox-county-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/knox-county-oh>
+- [Age Distribution in Kosciusko, MS: 17.6% Are 65 or Older](age-distribution-kosciusko-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/kosciusko-ms>
+- [Age Distribution in La Grange, KY: 14.2% Are 65 or Older](age-distribution-la-grange-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/la-grange-ky>
+- [Age Distribution in Lackland AFB, TX: 0.0% Are 65 or Older](age-distribution-lackland-afb-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lackland-afb-tx>
+- [Age Distribution in Lafayette Parish, LA: 14.7% Are 65 or Older](age-distribution-lafayette-parish-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lafayette-parish-la>
+- [Age Distribution in Lake Charles, LA: 16.9% Are 65 or Older](age-distribution-lake-charles-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lake-charles-la>
+- [Age Distribution in Lake County, TN: 16.4% Are 65 or Older](age-distribution-lake-county-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lake-county-tn>
+- [Age Distribution in Lake St. Louis, MO: 20.5% Are 65 or Older](age-distribution-lake-st-louis-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lake-st-louis-mo>
+- [Age Distribution in Lakeview Estates, GA: 1.7% Are 65 or Older](age-distribution-lakeview-estates-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lakeview-estates-ga>
+- [Age Distribution in Lame Deer, MT: 7.8% Are 65 or Older](age-distribution-lame-deer-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lame-deer-mt>
+- [Age Distribution in Lander County, NV: 14.7% Are 65 or Older](age-distribution-lander-county-nv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lander-county-nv>
+- [Age Distribution in Lansing, KS: 15.7% Are 65 or Older](age-distribution-lansing-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lansing-ks>
+- [Age Distribution in Las Animas County, CO: 26.0% Are 65 or Older](age-distribution-las-animas-county-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/las-animas-county-co>
+- [Age Distribution in Lauderdale County, AL: 20.5% Are 65 or Older](age-distribution-lauderdale-county-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lauderdale-county-al>
+- [Age Distribution in Laurel, MT: 14.5% Are 65 or Older](age-distribution-laurel-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/laurel-mt>
+- [Age Distribution in Lawrence County, OH: 19.1% Are 65 or Older](age-distribution-lawrence-county-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lawrence-county-oh>
+- [Age Distribution in Layton, UT: 10.8% Are 65 or Older](age-distribution-layton-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/layton-ut>
+- [Age Distribution in Lebanon County, PA: 20.5% Are 65 or Older](age-distribution-lebanon-county-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lebanon-county-pa>
+- [Age Distribution in Lee County, GA: 13.8% Are 65 or Older](age-distribution-lee-county-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lee-county-ga>
+- [Age Distribution in Leesylvania, VA: 8.8% Are 65 or Older](age-distribution-leesylvania-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/leesylvania-va>
+- [Age Distribution in Lemmon, SD: 31.0% Are 65 or Older](age-distribution-lemmon-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lemmon-sd>
+- [Age Distribution in Leon County, TX: 24.6% Are 65 or Older](age-distribution-leon-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/leon-county-tx>
+- [Age Distribution in Lewis County, NY: 20.5% Are 65 or Older](age-distribution-lewis-county-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lewis-county-ny>
+- [Age Distribution in Lexington-Fayette, KY: 14.7% Are 65 or Older](age-distribution-lexington-fayette-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lexington-fayette-ky>
+- [Age Distribution in Liberty County, TX: 11.5% Are 65 or Older](age-distribution-liberty-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/liberty-county-tx>
+- [Age Distribution in Lincoln County, CO: 18.3% Are 65 or Older](age-distribution-lincoln-county-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lincoln-county-co>
+- [Age Distribution in Lincoln County, NM: 31.3% Are 65 or Older](age-distribution-lincoln-county-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lincoln-county-nm>
+- [Age Distribution in Lincoln, ME: 35.0% Are 65 or Older](age-distribution-lincoln-me.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lincoln-me>
+- [Age Distribution in Lindon, UT: 12.9% Are 65 or Older](age-distribution-lindon-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lindon-ut>
+- [Age Distribution in Lisbon, ND: 27.2% Are 65 or Older](age-distribution-lisbon-nd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lisbon-nd>
+- [Age Distribution in Livingston County, IL: 20.1% Are 65 or Older](age-distribution-livingston-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/livingston-county-il>
+- [Age Distribution in Logan County, AR: 19.9% Are 65 or Older](age-distribution-logan-county-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/logan-county-ar>
+- [Age Distribution in Lolo, MT: 12.2% Are 65 or Older](age-distribution-lolo-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lolo-mt>
+- [Age Distribution in Long Hill CDP (Greater Bridgeport County), CT](age-distribution-long-hill-cdp-greater-bridgeport-county-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/long-hill-cdp-greater-bridgeport-county-ct>
+- [Age Distribution in Los Alamos, NM: 17.4% Are 65 or Older](age-distribution-los-alamos-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/los-alamos-nm>
+- [Age Distribution in Loup County, NE: 24.2% Are 65 or Older](age-distribution-loup-county-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/loup-county-ne>
+- [Age Distribution in Lowndes County, MS: 17.3% Are 65 or Older](age-distribution-lowndes-county-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lowndes-county-ms>
+- [Age Distribution in Lunenburg County, VA: 23.2% Are 65 or Older](age-distribution-lunenburg-county-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lunenburg-county-va>
+- [Age Distribution in Lynn, MA: 13.7% Are 65 or Older](age-distribution-lynn-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/lynn-ma>
+- [Age Distribution in Macomb County, MI: 18.3% Are 65 or Older](age-distribution-macomb-county-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/macomb-county-mi>
+- [Age Distribution in Madison Center, CT: 35.5% Are 65 or Older](age-distribution-madison-center-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/madison-center-ct>
+- [Age Distribution in Madison County, MT: 30.8% Are 65 or Older](age-distribution-madison-county-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/madison-county-mt>
+- [Age Distribution in Madison Parish, LA: 17.5% Are 65 or Older](age-distribution-madison-parish-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/madison-parish-la>
+- [Age Distribution in Maize, KS: 11.3% Are 65 or Older](age-distribution-maize-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/maize-ks>
+- [Age Distribution in Manassas Park city, VA: 10.4% Are 65 or Older](age-distribution-manassas-park-city-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/manassas-park-city-va>
+- [Age Distribution in Manhattan, KS: 9.9% Are 65 or Older](age-distribution-manhattan-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/manhattan-ks>
+- [Age Distribution in Maple Grove, MN: 15.4% Are 65 or Older](age-distribution-maple-grove-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/maple-grove-mn>
+- [Age Distribution in Maricopa County, AZ: 16.3% Are 65 or Older](age-distribution-maricopa-county-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/maricopa-county-az>
+- [Age Distribution in Marion County, IN: 13.2% Are 65 or Older](age-distribution-marion-county-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/marion-county-in>
+- [Age Distribution in Marion, IN: 18.5% Are 65 or Older](age-distribution-marion-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/marion-in>
+- [Age Distribution in Marshall, AR: 30.4% Are 65 or Older](age-distribution-marshall-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/marshall-ar>
+- [Age Distribution in Marshall County, WV: 23.8% Are 65 or Older](age-distribution-marshall-county-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/marshall-county-wv>
+- [Age Distribution in Martinez, GA: 17.7% Are 65 or Older](age-distribution-martinez-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/martinez-ga>
+- [Age Distribution in Mason County, TX: 35.2% Are 65 or Older](age-distribution-mason-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mason-county-tx>
+- [Age Distribution in Maui County, HI: 20.7% Are 65 or Older](age-distribution-maui-county-hi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/maui-county-hi>
+- [Age Distribution in McAlester, OK: 15.8% Are 65 or Older](age-distribution-mcalester-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mcalester-ok>
+- [Age Distribution in McCook, NE: 20.8% Are 65 or Older](age-distribution-mccook-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mccook-ne>
+- [Age Distribution in McDuffie County, GA: 19.0% Are 65 or Older](age-distribution-mcduffie-county-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mcduffie-county-ga>
+- [Age Distribution in McLean County, IL: 14.6% Are 65 or Older](age-distribution-mclean-county-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mclean-county-il>
+- [Age Distribution in McPherson County, KS: 20.0% Are 65 or Older](age-distribution-mcpherson-county-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mcpherson-county-ks>
+- [Age Distribution in Mechanicsville, VA: 19.8% Are 65 or Older](age-distribution-mechanicsville-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mechanicsville-va>
+- [Age Distribution in Meigs County, OH: 21.2% Are 65 or Older](age-distribution-meigs-county-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/meigs-county-oh>
+- [Age Distribution in Mendocino County, CA: 24.5% Are 65 or Older](age-distribution-mendocino-county-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mendocino-county-ca>
+- [Age Distribution in Mercer County, ND: 22.5% Are 65 or Older](age-distribution-mercer-county-nd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mercer-county-nd>
+- [Age Distribution in Merrick County, NE: 21.8% Are 65 or Older](age-distribution-merrick-county-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/merrick-county-ne>
+- [Age Distribution in Methuen, MA: 17.2% Are 65 or Older](age-distribution-methuen-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/methuen-ma>
+- [Age Distribution in Middlebury, VT: 19.8% Are 65 or Older](age-distribution-middlebury-vt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/middlebury-vt>
+- [Age Distribution in Middleville, MI: 9.2% Are 65 or Older](age-distribution-middleville-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/middleville-mi>
+- [Age Distribution in Milbank, SD: 29.4% Are 65 or Older](age-distribution-milbank-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/milbank-sd>
+- [Age Distribution in Mill Bay, AK: 10.4% Are 65 or Older](age-distribution-mill-bay-ak.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mill-bay-ak>
+- [Age Distribution in Millington, TN: 17.1% Are 65 or Older](age-distribution-millington-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/millington-tn>
+- [Age Distribution in Milton, WV: 12.8% Are 65 or Older](age-distribution-milton-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/milton-wv>
+- [Age Distribution in Mingo County, WV: 21.9% Are 65 or Older](age-distribution-mingo-county-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mingo-county-wv>
+- [Age Distribution in Mission, SD: 6.4% Are 65 or Older](age-distribution-mission-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mission-sd>
+- [Age Distribution in Mitchell County, TX: 14.6% Are 65 or Older](age-distribution-mitchell-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mitchell-county-tx>
+- [Age Distribution in Moline, IL: 18.7% Are 65 or Older](age-distribution-moline-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/moline-il>
+- [Age Distribution in Monroe County, GA: 19.1% Are 65 or Older](age-distribution-monroe-county-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/monroe-county-ga>
+- [Age Distribution in Monroe County, WI: 18.0% Are 65 or Older](age-distribution-monroe-county-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/monroe-county-wi>
+- [Age Distribution in Montcalm County, MI: 17.9% Are 65 or Older](age-distribution-montcalm-county-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/montcalm-county-mi>
+- [Age Distribution in Montgomery County, IN: 18.9% Are 65 or Older](age-distribution-montgomery-county-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/montgomery-county-in>
+- [Age Distribution in Montgomery County, VA: 14.1% Are 65 or Older](age-distribution-montgomery-county-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/montgomery-county-va>
+- [Age Distribution in Moody, AL: 20.4% Are 65 or Older](age-distribution-moody-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/moody-al>
+- [Age Distribution in Mora County, NM: 34.0% Are 65 or Older](age-distribution-mora-county-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mora-county-nm>
+- [Age Distribution in Morgan County, MO: 24.0% Are 65 or Older](age-distribution-morgan-county-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/morgan-county-mo>
+- [Age Distribution in Morristown, NJ: 14.3% Are 65 or Older](age-distribution-morristown-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/morristown-nj>
+- [Age Distribution in Motley County, TX: 29.6% Are 65 or Older](age-distribution-motley-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/motley-county-tx>
+- [Age Distribution in Mount Morris, MI: 9.1% Are 65 or Older](age-distribution-mount-morris-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mount-morris-mi>
+- [Age Distribution in Mountain Home, AR: 33.0% Are 65 or Older](age-distribution-mountain-home-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mountain-home-ar>
+- [Age Distribution in Muncie, IN: 14.3% Are 65 or Older](age-distribution-muncie-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/muncie-in>
+- [Age Distribution in Murrysville, PA: 30.2% Are 65 or Older](age-distribution-murrysville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/murrysville-pa>
+- [Age Distribution in Mustang, OK: 15.0% Are 65 or Older](age-distribution-mustang-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/mustang-ok>
+- [Age Distribution in Naples Manor, FL: 4.7% Are 65 or Older](age-distribution-naples-manor-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/naples-manor-fl>
+- [Age Distribution in Naugatuck, CT: 15.6% Are 65 or Older](age-distribution-naugatuck-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/naugatuck-ct>
+- [Age Distribution in Nellysford, VA: 41.9% Are 65 or Older](age-distribution-nellysford-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/nellysford-va>
+- [Age Distribution in New Albany, IN: 17.9% Are 65 or Older](age-distribution-new-albany-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/new-albany-in>
+- [Age Distribution in New Castle County, DE: 17.1% Are 65 or Older](age-distribution-new-castle-county-de.md) — source: <https://www.aptologia.com/us/studies/age-distribution/new-castle-county-de>
+- [Age Distribution in New Iberia, LA: 18.2% Are 65 or Older](age-distribution-new-iberia-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/new-iberia-la>
+- [Age Distribution in New Preston, CT: 31.3% Are 65 or Older](age-distribution-new-preston-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/new-preston-ct>
+- [Age Distribution in Newberg, OR: 16.0% Are 65 or Older](age-distribution-newberg-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/newberg-or>
+- [Age Distribution in Newport, KY: 17.4% Are 65 or Older](age-distribution-newport-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/newport-ky>
+- [Age Distribution in Newton, IA: 21.5% Are 65 or Older](age-distribution-newton-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/newton-ia>
+- [Age Distribution in Nicollet County, MN: 17.6% Are 65 or Older](age-distribution-nicollet-county-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/nicollet-county-mn>
+- [Age Distribution in Nodaway County, MO: 17.8% Are 65 or Older](age-distribution-nodaway-county-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/nodaway-county-mo>
+- [Age Distribution in Norman County, MN: 21.7% Are 65 or Older](age-distribution-norman-county-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/norman-county-mn>
+- [Age Distribution in North Chicago, IL: 6.9% Are 65 or Older](age-distribution-north-chicago-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/north-chicago-il>
+- [Age Distribution in North Liberty, IA: 7.2% Are 65 or Older](age-distribution-north-liberty-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/north-liberty-ia>
+- [Age Distribution in North Ridgeville, OH: 19.3% Are 65 or Older](age-distribution-north-ridgeville-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/north-ridgeville-oh>
+- [Age Distribution in North Windham, ME: 18.4% Are 65 or Older](age-distribution-north-windham-me.md) — source: <https://www.aptologia.com/us/studies/age-distribution/north-windham-me>
+- [Age Distribution in Northumberland County, PA: 22.3% Are 65 or Older](age-distribution-northumberland-county-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/northumberland-county-pa>
+- [Age Distribution in Norwich, CT: 16.9% Are 65 or Older](age-distribution-norwich-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/norwich-ct>
+- [Age Distribution in Oak Creek, WI: 15.1% Are 65 or Older](age-distribution-oak-creek-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/oak-creek-wi>
+- [Age Distribution in Oak Park, MI: 17.4% Are 65 or Older](age-distribution-oak-park-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/oak-park-mi>
+- [Age Distribution in Oakville, MO: 22.2% Are 65 or Older](age-distribution-oakville-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/oakville-mo>
+- [Age Distribution in Ocean Springs, MS: 21.4% Are 65 or Older](age-distribution-ocean-springs-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ocean-springs-ms>
+- [Age Distribution in O'Fallon, IL: 16.7% Are 65 or Older](age-distribution-ofallon-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ofallon-il>
+- [Age Distribution in Ohatchee, AL: 30.7% Are 65 or Older](age-distribution-ohatchee-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ohatchee-al>
+- [Age Distribution in Okmulgee County, OK: 18.5% Are 65 or Older](age-distribution-okmulgee-county-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/okmulgee-county-ok>
+- [Age Distribution in Olive Branch, MS: 13.4% Are 65 or Older](age-distribution-olive-branch-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/olive-branch-ms>
+- [Age Distribution in Oneida County, ID: 19.9% Are 65 or Older](age-distribution-oneida-county-id.md) — source: <https://www.aptologia.com/us/studies/age-distribution/oneida-county-id>
+- [Age Distribution in Oolitic, IN: 30.2% Are 65 or Older](age-distribution-oolitic-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/oolitic-in>
+- [Age Distribution in Orange County, VT: 23.6% Are 65 or Older](age-distribution-orange-county-vt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/orange-county-vt>
+- [Age Distribution in Orland Park, IL: 24.8% Are 65 or Older](age-distribution-orland-park-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/orland-park-il>
+- [Age Distribution in Osage County, KS: 20.9% Are 65 or Older](age-distribution-osage-county-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/osage-county-ks>
+- [Age Distribution in Oskaloosa, IA: 20.4% Are 65 or Older](age-distribution-oskaloosa-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/oskaloosa-ia>
+- [Age Distribution in Ottawa County, OH: 27.7% Are 65 or Older](age-distribution-ottawa-county-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ottawa-county-oh>
+- [Age Distribution in Owasso, OK: 12.8% Are 65 or Older](age-distribution-owasso-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/owasso-ok>
+- [Age Distribution in Oxnard, CA: 12.2% Are 65 or Older](age-distribution-oxnard-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/oxnard-ca>
+- [Age Distribution in Palatine, IL: 16.9% Are 65 or Older](age-distribution-palatine-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/palatine-il>
+- [Age Distribution in Palos Heights, IL: 32.3% Are 65 or Older](age-distribution-palos-heights-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/palos-heights-il>
+- [Age Distribution in Paramus, NJ: 26.2% Are 65 or Older](age-distribution-paramus-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/paramus-nj>
+- [Age Distribution in Parker County, TX: 16.0% Are 65 or Older](age-distribution-parker-county-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/parker-county-tx>
+- [Age Distribution in Pasadena, MD: 11.8% Are 65 or Older](age-distribution-pasadena-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/pasadena-md>
+- [Age Distribution in Paulding County, OH: 19.3% Are 65 or Older](age-distribution-paulding-county-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/paulding-county-oh>
+- [Age Distribution in Peabody, MA: 24.3% Are 65 or Older](age-distribution-peabody-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/peabody-ma>
+- [Age Distribution in Pelican Marsh, FL: 69.2% Are 65 or Older](age-distribution-pelican-marsh-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/pelican-marsh-fl>
+- [Age Distribution in Penn State Erie (Behrend), PA: 0.0% Are 65 or Older](age-distribution-penn-state-erie-behrend-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/penn-state-erie-behrend-pa>
+- [Age Distribution in Perkins County, NE: 23.9% Are 65 or Older](age-distribution-perkins-county-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/perkins-county-ne>
+- [Age Distribution in Perry County, TN: 21.9% Are 65 or Older](age-distribution-perry-county-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/perry-county-tn>
+- [Age Distribution in Petersburg city, VA: 16.8% Are 65 or Older](age-distribution-petersburg-city-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/petersburg-city-va>
+- [Age Distribution in Philippi, WV: 24.2% Are 65 or Older](age-distribution-philippi-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/philippi-wv>
+- [Age Distribution in Pickens County, GA: 23.0% Are 65 or Older](age-distribution-pickens-county-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/pickens-county-ga>
+- [Age Distribution in Pike County, AR: 21.0% Are 65 or Older](age-distribution-pike-county-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/pike-county-ar>
+- [Age Distribution in Pima County, AZ: 21.6% Are 65 or Older](age-distribution-pima-county-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/pima-county-az>
+- [Age Distribution in Pinedale, WY: 22.5% Are 65 or Older](age-distribution-pinedale-wy.md) — source: <https://www.aptologia.com/us/studies/age-distribution/pinedale-wy>
+- [Age Distribution in Pittsboro, IN: 8.3% Are 65 or Older](age-distribution-pittsboro-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/pittsboro-in>
+- [Age Distribution in Plainfield, IN: 16.0% Are 65 or Older](age-distribution-plainfield-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/plainfield-in>
+- [Age Distribution in Pleasant Grove, OH: 38.1% Are 65 or Older](age-distribution-pleasant-grove-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/pleasant-grove-oh>
+- [Age Distribution in Plymouth County, MA: 19.8% Are 65 or Older](age-distribution-plymouth-county-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/plymouth-county-ma>
+- [Age Distribution in Point Pleasant, WV: 28.9% Are 65 or Older](age-distribution-point-pleasant-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/point-pleasant-wv>
