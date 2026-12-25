@@ -3634,3 +3634,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Commute Time in Sierra County, NM: 4.7% Travel an Hour or More](commute-time-sierra-county-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/sierra-county-nm>
 - [Commute Time in Silverton, OR: 12.7% Travel an Hour or More](commute-time-silverton-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/silverton-or>
 - [Commute Time in Siskiyou County, CA: 8.0% Travel an Hour or More](commute-time-siskiyou-county-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/siskiyou-county-ca>
+- [Commute Time in Sleepy Hollow, WY: 0.0% Travel an Hour or More](commute-time-sleepy-hollow-wy.md) — source: <https://www.aptologia.com/us/studies/commute-time/sleepy-hollow-wy>
+- [Commute Time in Smyth County, VA: 4.8% Travel an Hour or More](commute-time-smyth-county-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/smyth-county-va>
+- [Commute Time in Solano County, CA: 16.1% Travel an Hour or More](commute-time-solano-county-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/solano-county-ca>
+- [Commute Time in Sonoma County, CA: 8.9% Travel an Hour or More](commute-time-sonoma-county-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/sonoma-county-ca>
+- [Commute Time in South Fulton, GA: 11.7% Travel an Hour or More](commute-time-south-fulton-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/south-fulton-ga>
+- [Commute Time in South Portland, ME: 2.7% Travel an Hour or More](commute-time-south-portland-me.md) — source: <https://www.aptologia.com/us/studies/commute-time/south-portland-me>
+- [Commute Time in Southwood Acres, CT: 3.8% Travel an Hour or More](commute-time-southwood-acres-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/southwood-acres-ct>
+- [Commute Time in Spencer County, IN: 8.8% Travel an Hour or More](commute-time-spencer-county-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/spencer-county-in>
+- [Commute Time in Spring Hill, KS: 6.1% Travel an Hour or More](commute-time-spring-hill-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/spring-hill-ks>
+- [Commute Time in Springfield, OR: 4.4% Travel an Hour or More](commute-time-springfield-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/springfield-or>
+- [Commute Time in St. Bernard Parish, LA: 10.1% Travel an Hour or More](commute-time-st-bernard-parish-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/st-bernard-parish-la>
+- [Commute Time in St. Cloud, MN: 5.3% Travel an Hour or More](commute-time-st-cloud-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/st-cloud-mn>
+- [Commute Time in St. John the Baptist Parish, LA: 9.5% Travel an Hour or More](commute-time-st-john-the-baptist-parish-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/st-john-the-baptist-parish-la>
+- [Commute Time in St. Louis Park, MN: 3.2% Travel an Hour or More](commute-time-st-louis-park-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/st-louis-park-mn>
+- [Commute Time in St. Paul Park, MN: 0.4% Travel an Hour or More](commute-time-st-paul-park-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/st-paul-park-mn>
+- [Commute Time in Stanly County, NC: 11.8% Travel an Hour or More](commute-time-stanly-county-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/stanly-county-nc>
+- [Commute Time in Stark County, OH: 4.6% Travel an Hour or More](commute-time-stark-county-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/stark-county-oh>
+- [Commute Time in Stearns County, MN: 6.0% Travel an Hour or More](commute-time-stearns-county-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/stearns-county-mn>
+- [Commute Time in Sterling County, TX: 8.4% Travel an Hour or More](commute-time-sterling-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/sterling-county-tx>
+- [Commute Time in Stewartville, MN: 0.9% Travel an Hour or More](commute-time-stewartville-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/stewartville-mn>
+- [Commute Time in Stonecrest, GA: 15.3% Travel an Hour or More](commute-time-stonecrest-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/stonecrest-ga>
+- [Commute Time in Stroudsburg, PA: 29.4% Travel an Hour or More](commute-time-stroudsburg-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/stroudsburg-pa>
+- [Commute Time in Sugar Hill, GA: 13.2% Travel an Hour or More](commute-time-sugar-hill-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/sugar-hill-ga>
+- [Commute Time in Summerlin South, NV: 3.2% Travel an Hour or More](commute-time-summerlin-south-nv.md) — source: <https://www.aptologia.com/us/studies/commute-time/summerlin-south-nv>
+- [Commute Time in Sumner County, KS: 4.4% Travel an Hour or More](commute-time-sumner-county-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/sumner-county-ks>
+- [Commute Time in Suncook, NH: 4.4% Travel an Hour or More](commute-time-suncook-nh.md) — source: <https://www.aptologia.com/us/studies/commute-time/suncook-nh>
+- [Commute Time in Surry County, VA: 30.1% Travel an Hour or More](commute-time-surry-county-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/surry-county-va>
+- [Commute Time in Swainsboro, GA: 21.8% Travel an Hour or More](commute-time-swainsboro-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/swainsboro-ga>
+- [Commute Time in Syracuse, NY: 3.9% Travel an Hour or More](commute-time-syracuse-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/syracuse-ny>
+- [Commute Time in Tallapoosa County, AL: 7.0% Travel an Hour or More](commute-time-tallapoosa-county-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/tallapoosa-county-al>
+- [Commute Time in Tarrant County, TX: 7.2% Travel an Hour or More](commute-time-tarrant-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/tarrant-county-tx>
+- [Commute Time in Taylor Mill, KY: 0.8% Travel an Hour or More](commute-time-taylor-mill-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/taylor-mill-ky>
+- [Commute Time in Telluride, CO: 0.0% Travel an Hour or More](commute-time-telluride-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/telluride-co>
+- [Commute Time in Terrytown, LA: 8.8% Travel an Hour or More](commute-time-terrytown-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/terrytown-la>
+- [Commute Time in The Village, OK: 0.8% Travel an Hour or More](commute-time-the-village-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/the-village-ok>
+- [Commute Time in Thomson, GA: 1.4% Travel an Hour or More](commute-time-thomson-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/thomson-ga>
+- [Commute Time in Tillman County, OK: 10.8% Travel an Hour or More](commute-time-tillman-county-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/tillman-county-ok>
+- [Commute Time in Titus County, TX: 6.2% Travel an Hour or More](commute-time-titus-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/titus-county-tx>
+- [Commute Time in Tontitown, AR: 1.9% Travel an Hour or More](commute-time-tontitown-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/tontitown-ar>
+- [Commute Time in Towner County, ND: 5.3% Travel an Hour or More](commute-time-towner-county-nd.md) — source: <https://www.aptologia.com/us/studies/commute-time/towner-county-nd>
+- [Commute Time in Tremonton, UT: 6.1% Travel an Hour or More](commute-time-tremonton-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/tremonton-ut>
+- [Commute Time in Troutdale, OR: 4.0% Travel an Hour or More](commute-time-troutdale-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/troutdale-or>
+- [Commute Time in Tuba City, AZ: 15.1% Travel an Hour or More](commute-time-tuba-city-az.md) — source: <https://www.aptologia.com/us/studies/commute-time/tuba-city-az>
+- [Commute Time in Tunica Resorts, MS: 25.1% Travel an Hour or More](commute-time-tunica-resorts-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/tunica-resorts-ms>
+- [Commute Time in Twiggs County, GA: 3.8% Travel an Hour or More](commute-time-twiggs-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/twiggs-county-ga>
+- [Commute Time in Umatilla County, OR: 4.6% Travel an Hour or More](commute-time-umatilla-county-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/umatilla-county-or>
+- [Commute Time in Union County, MS: 4.8% Travel an Hour or More](commute-time-union-county-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/union-county-ms>
+- [Commute Time in Union, KY: 2.7% Travel an Hour or More](commute-time-union-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/union-ky>
+- [Commute Time in Upper Montclair, NJ: 36.8% Travel an Hour or More](commute-time-upper-montclair-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/upper-montclair-nj>
+- [Commute Time in Vado, NM: 2.2% Travel an Hour or More](commute-time-vado-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/vado-nm>
+- [Commute Time in Valley County, MT: 5.4% Travel an Hour or More](commute-time-valley-county-mt.md) — source: <https://www.aptologia.com/us/studies/commute-time/valley-county-mt>
+- [Commute Time in Van Wert County, OH: 3.7% Travel an Hour or More](commute-time-van-wert-county-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/van-wert-county-oh>
+- [Commute Time in Vermillion County, IN: 9.3% Travel an Hour or More](commute-time-vermillion-county-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/vermillion-county-in>
+- [Commute Time in Victor, ID: 16.0% Travel an Hour or More](commute-time-victor-id.md) — source: <https://www.aptologia.com/us/studies/commute-time/victor-id>
+- [Commute Time in Vineyard, UT: 3.3% Travel an Hour or More](commute-time-vineyard-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/vineyard-ut>
+- [Commute Time in Wabaunsee County, KS: 6.6% Travel an Hour or More](commute-time-wabaunsee-county-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/wabaunsee-county-ks>
+- [Commute Time in Waihee-Waiehu, HI: 5.7% Travel an Hour or More](commute-time-waihee-waiehu-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/waihee-waiehu-hi>
+- [Commute Time in Waipio, HI: 8.1% Travel an Hour or More](commute-time-waipio-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/waipio-hi>
+- [Commute Time in Walker County, TX: 9.8% Travel an Hour or More](commute-time-walker-county-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/walker-county-tx>
+- [Commute Time in Waltham, MA: 6.5% Travel an Hour or More](commute-time-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/waltham-ma>
+- [Commute Time in Ware, MA: 1.4% Travel an Hour or More](commute-time-ware-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/ware-ma>
+- [Commute Time in Warren County, NC: 10.4% Travel an Hour or More](commute-time-warren-county-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/warren-county-nc>
+- [Commute Time in Warrior, AL: 0.7% Travel an Hour or More](commute-time-warrior-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/warrior-al>
+- [Commute Time in Washington County, GA: 6.8% Travel an Hour or More](commute-time-washington-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/washington-county-ga>
+- [Commute Time in Washington County, NC: 19.1% Travel an Hour or More](commute-time-washington-county-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/washington-county-nc>
+- [Commute Time in Washington County, VT: 6.2% Travel an Hour or More](commute-time-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/commute-time/washington-county-vt>
+- [Commute Time in Wasilla, AK: 14.0% Travel an Hour or More](commute-time-wasilla-ak.md) — source: <https://www.aptologia.com/us/studies/commute-time/wasilla-ak>
+- [Commute Time in Waukesha County, WI: 3.5% Travel an Hour or More](commute-time-waukesha-county-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/waukesha-county-wi>
+- [Commute Time in Waverly, NE: 3.5% Travel an Hour or More](commute-time-waverly-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/waverly-ne>
+- [Commute Time in Wayne County, NE: 1.9% Travel an Hour or More](commute-time-wayne-county-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/wayne-county-ne>
+- [Commute Time in Waynesville, NC: 1.0% Travel an Hour or More](commute-time-waynesville-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/waynesville-nc>
+- [Commute Time in Webster County, NE: 7.8% Travel an Hour or More](commute-time-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/webster-county-ne>
+- [Commute Time in Wells County, IN: 6.0% Travel an Hour or More](commute-time-wells-county-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/wells-county-in>
+- [Commute Time in West Brattleboro, VT: 16.4% Travel an Hour or More](commute-time-west-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/commute-time/west-brattleboro-vt>
+- [Commute Time in West Haven, UT: 6.6% Travel an Hour or More](commute-time-west-haven-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/west-haven-ut>
+- [Commute Time in West Pleasant View, CO: 1.0% Travel an Hour or More](commute-time-west-pleasant-view-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/west-pleasant-view-co>
+- [Commute Time in Westbrook Center, CT: 2.8% Travel an Hour or More](commute-time-westbrook-center-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/westbrook-center-ct>
+- [Commute Time in Westminster, LA: 1.3% Travel an Hour or More](commute-time-westminster-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/westminster-la>
+- [Commute Time in Wexford County, MI: 7.0% Travel an Hour or More](commute-time-wexford-county-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/wexford-county-mi>
+- [Commute Time in White County, IN: 4.7% Travel an Hour or More](commute-time-white-county-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/white-county-in>
+- [Commute Time in Whiteside County, IL: 5.7% Travel an Hour or More](commute-time-whiteside-county-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/whiteside-county-il>
+- [Commute Time in Wichita, KS: 2.7% Travel an Hour or More](commute-time-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/wichita-ks>
+- [Commute Time in Wilkin County, MN: 6.3% Travel an Hour or More](commute-time-wilkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/wilkin-county-mn>
+- [Commute Time in Williamsburg, KY: 1.2% Travel an Hour or More](commute-time-williamsburg-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/williamsburg-ky>
+- [Commute Time in Willoughby Hills, OH: 0.8% Travel an Hour or More](commute-time-willoughby-hills-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/willoughby-hills-oh>
+- [Commute Time in Winchester, KY: 4.4% Travel an Hour or More](commute-time-winchester-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/winchester-ky>
+- [Commute Time in Winfield, KS: 9.1% Travel an Hour or More](commute-time-winfield-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/winfield-ks>
+- [Commute Time in Winona County, MN: 3.9% Travel an Hour or More](commute-time-winona-county-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/winona-county-mn>
+- [Commute Time in Wirt County, WV: 9.9% Travel an Hour or More](commute-time-wirt-county-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/wirt-county-wv>
+- [Commute Time in Wood County, WV: 5.4% Travel an Hour or More](commute-time-wood-county-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/wood-county-wv>
+- [Commute Time in Woodlawn CDP (Fairfax County), VA](commute-time-woodlawn-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/woodlawn-cdp-fairfax-county-va>
+- [Commute Time in Woodward, OK: 9.0% Travel an Hour or More](commute-time-woodward-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/woodward-ok>
+- [Commute Time in Wright County, MN: 9.3% Travel an Hour or More](commute-time-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/wright-county-mn>
+- [Commute Time in Wythe County, VA: 6.2% Travel an Hour or More](commute-time-wythe-county-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/wythe-county-va>
+- [Commute Time in Yates County, NY: 7.6% Travel an Hour or More](commute-time-yates-county-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/yates-county-ny>
+- [Commute Time in York County, NE: 2.3% Travel an Hour or More](commute-time-york-county-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/york-county-ne>
+- [Commute Time in Ypsilanti, MI: 3.2% Travel an Hour or More](commute-time-ypsilanti-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/ypsilanti-mi>
+- [Commute Time in Ziebach County, SD: 3.4% Travel an Hour or More](commute-time-ziebach-county-sd.md) — source: <https://www.aptologia.com/us/studies/commute-time/ziebach-county-sd>
+- [Computers and Smartphones at Home in ZIP Code 01453 (Leominster, MA)](computers-and-smartphones-01453.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/01453>
+- [Computers and Smartphones at Home in ZIP Code 01821 (Billerica, MA)](computers-and-smartphones-01821.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/01821>
+- [Computers and Smartphones at Home in ZIP Code 01905 (Lynn, MA)](computers-and-smartphones-01905.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/01905>
+- [Computers and Smartphones at Home in ZIP Code 02119 (Roxbury, MA)](computers-and-smartphones-02119.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02119>
+- [Computers and Smartphones at Home in ZIP Code 02145 (Somerville, MA)](computers-and-smartphones-02145.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02145>
+- [Computers and Smartphones at Home in ZIP Code 02360 (Plymouth, MA)](computers-and-smartphones-02360.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02360>
+- [Computers and Smartphones at Home in ZIP Code 02804 (Ashaway, RI)](computers-and-smartphones-02804.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02804>
+- [Computers and Smartphones at Home in ZIP Code 02828 (Greenville, RI)](computers-and-smartphones-02828.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02828>
+- [Computers and Smartphones at Home in ZIP Code 02859 (Pascoag, RI)](computers-and-smartphones-02859.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02859>
+- [Computers and Smartphones at Home in ZIP Code 02885 (Warren, RI)](computers-and-smartphones-02885.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02885>
+- [Computers and Smartphones at Home in ZIP Code 02905 (Providence, RI)](computers-and-smartphones-02905.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02905>
+- [Computers and Smartphones at Home in ZIP Code 02920 (Cranston, RI)](computers-and-smartphones-02920.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/02920>
+- [Computers and Smartphones at Home in ZIP Code 03053 (Londonderry, NH)](computers-and-smartphones-03053.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/03053>
+- [Computers and Smartphones at Home in ZIP Code 03087 (Windham, NH)](computers-and-smartphones-03087.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/03087>
+- [Computers and Smartphones at Home in ZIP Code 03244 (Hillsborough, NH)](computers-and-smartphones-03244.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/03244>
+- [Computers and Smartphones at Home in ZIP Code 03304 (Bow, NH)](computers-and-smartphones-03304.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/03304>
+- [Computers and Smartphones at Home in ZIP Code 03766 (Lebanon, NH)](computers-and-smartphones-03766.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/03766>
+- [Computers and Smartphones at Home in ZIP Code 03857 (Newmarket, NH)](computers-and-smartphones-03857.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/03857>
+- [Computers and Smartphones at Home in ZIP Code 03904 (Kittery, ME)](computers-and-smartphones-03904.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/03904>
+- [Computers and Smartphones at Home in ZIP Code 04039 (Gray, ME)](computers-and-smartphones-04039.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/04039>
+- [Computers and Smartphones at Home in ZIP Code 04086 (Topsham, ME)](computers-and-smartphones-04086.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/04086>
+- [Computers and Smartphones at Home in ZIP Code 04240 (Lewiston, ME)](computers-and-smartphones-04240.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/04240>
+- [Computers and Smartphones at Home in ZIP Code 04345 (Gardiner, ME)](computers-and-smartphones-04345.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/04345>
+- [Computers and Smartphones at Home in ZIP Code 04572 (Waldoboro, ME)](computers-and-smartphones-04572.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/04572>
+- [Computers and Smartphones at Home in ZIP Code 04915 (Belfast, ME)](computers-and-smartphones-04915.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/04915>
+- [Computers and Smartphones at Home in ZIP Code 05068 (South Royalton, VT)](computers-and-smartphones-05068.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/05068>
+- [Computers and Smartphones at Home in ZIP Code 05262 (Shaftsbury, VT)](computers-and-smartphones-05262.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/05262>
+- [Computers and Smartphones at Home in ZIP Code 05450 (Enosburg Falls, VT)](computers-and-smartphones-05450.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/05450>
+- [Computers and Smartphones at Home in ZIP Code 05478 (Saint Albans, VT)](computers-and-smartphones-05478.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/05478>
+- [Computers and Smartphones at Home in ZIP Code 05663 (Northfield, VT)](computers-and-smartphones-05663.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/05663>
+- [Computers and Smartphones at Home in ZIP Code 05753 (Middlebury, VT)](computers-and-smartphones-05753.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/05753>
+- [Computers and Smartphones at Home in ZIP Code 05859 (North Troy, VT)](computers-and-smartphones-05859.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/05859>
+- [Computers and Smartphones at Home in ZIP Code 06062 (Plainville, CT)](computers-and-smartphones-06062.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/06062>
+- [Computers and Smartphones at Home in ZIP Code 06112 (Hartford, CT)](computers-and-smartphones-06112.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/06112>
+- [Computers and Smartphones at Home in ZIP Code 06450 (Meriden, CT)](computers-and-smartphones-06450.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/06450>
+- [Computers and Smartphones at Home in ZIP Code 06513 (New Haven, CT)](computers-and-smartphones-06513.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/06513>
+- [Computers and Smartphones at Home in ZIP Code 06705 (Waterbury, CT)](computers-and-smartphones-06705.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/06705>
+- [Computers and Smartphones at Home in ZIP Code 06830 (Greenwich, CT)](computers-and-smartphones-06830.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/06830>
+- [Computers and Smartphones at Home in ZIP Code 07011 (Clifton, NJ)](computers-and-smartphones-07011.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/07011>
+- [Computers and Smartphones at Home in ZIP Code 07083 (Union, NJ)](computers-and-smartphones-07083.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/07083>
+- [Computers and Smartphones at Home in ZIP Code 07304 (Jersey City, NJ)](computers-and-smartphones-07304.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/07304>
+- [Computers and Smartphones at Home in ZIP Code 07731 (Howell, NJ)](computers-and-smartphones-07731.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/07731>
+- [Computers and Smartphones at Home in ZIP Code 08094 (Williamstown, NJ)](computers-and-smartphones-08094.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/08094>
+- [Computers and Smartphones at Home in ZIP Code 08723 (Brick, NJ)](computers-and-smartphones-08723.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/08723>
+- [Computers and Smartphones at Home in ZIP Code 08854 (Piscataway, NJ)](computers-and-smartphones-08854.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/08854>
+- [Computers and Smartphones at Home in ZIP Code 10027 (New York, NY)](computers-and-smartphones-10027.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/10027>
+- [Computers and Smartphones at Home in ZIP Code 10457 (Bronx, NY)](computers-and-smartphones-10457.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/10457>
+- [Computers and Smartphones at Home in ZIP Code 10940 (Middletown, NY)](computers-and-smartphones-10940.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/10940>
+- [Computers and Smartphones at Home in ZIP Code 11212 (Brooklyn, NY)](computers-and-smartphones-11212.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/11212>
+- [Computers and Smartphones at Home in ZIP Code 11229 (Brooklyn, NY)](computers-and-smartphones-11229.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/11229>
+- [Computers and Smartphones at Home in ZIP Code 11377 (Woodside, NY)](computers-and-smartphones-11377.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/11377>
+- [Computers and Smartphones at Home in ZIP Code 14580 (Webster, NY)](computers-and-smartphones-14580.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/14580>
+- [Computers and Smartphones at Home in ZIP Code 16801 (State College, PA)](computers-and-smartphones-16801.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/16801>
+- [Computers and Smartphones at Home in ZIP Code 17522 (Ephrata, PA)](computers-and-smartphones-17522.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/17522>
+- [Computers and Smartphones at Home in ZIP Code 18702 (Wilkes Barre, PA)](computers-and-smartphones-18702.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/18702>
+- [Computers and Smartphones at Home in ZIP Code 19111 (Philadelphia, PA)](computers-and-smartphones-19111.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/19111>
+- [Computers and Smartphones at Home in ZIP Code 19140 (Philadelphia, PA)](computers-and-smartphones-19140.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/19140>
+- [Computers and Smartphones at Home in ZIP Code 19380 (West Chester, PA)](computers-and-smartphones-19380.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/19380>
+- [Computers and Smartphones at Home in ZIP Code 19703 (Claymont, DE)](computers-and-smartphones-19703.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/19703>
+- [Computers and Smartphones at Home in ZIP Code 19805 (Wilmington, DE)](computers-and-smartphones-19805.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/19805>
+- [Computers and Smartphones at Home in ZIP Code 19939 (Dagsboro, DE)](computers-and-smartphones-19939.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/19939>
+- [Computers and Smartphones at Home in ZIP Code 19956 (Laurel, DE)](computers-and-smartphones-19956.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/19956>
+- [Computers and Smartphones at Home in ZIP Code 19975 (Selbyville, DE)](computers-and-smartphones-19975.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/19975>
+- [Computers and Smartphones at Home in ZIP Code 20011 (Washington, DC)](computers-and-smartphones-20011.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/20011>
+- [Computers and Smartphones at Home in ZIP Code 20105 (Aldie, VA)](computers-and-smartphones-20105.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/20105>
+- [Computers and Smartphones at Home in ZIP Code 20171 (Herndon, VA)](computers-and-smartphones-20171.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/20171>
+- [Computers and Smartphones at Home in ZIP Code 20747 (District Heights, MD)](computers-and-smartphones-20747.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/20747>
+- [Computers and Smartphones at Home in ZIP Code 20853 (Rockville, MD)](computers-and-smartphones-20853.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/20853>
+- [Computers and Smartphones at Home in ZIP Code 21014 (Bel Air, MD)](computers-and-smartphones-21014.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/21014>
+- [Computers and Smartphones at Home in ZIP Code 21133 (Randallstown, MD)](computers-and-smartphones-21133.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/21133>
+- [Computers and Smartphones at Home in ZIP Code 21222 (Dundalk, MD)](computers-and-smartphones-21222.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/21222>
+- [Computers and Smartphones at Home in ZIP Code 21403 (Annapolis, MD)](computers-and-smartphones-21403.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/21403>
+- [Computers and Smartphones at Home in ZIP Code 22015 (Burke, VA)](computers-and-smartphones-22015.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/22015>
+- [Computers and Smartphones at Home in ZIP Code 22304 (Alexandria, VA)](computers-and-smartphones-22304.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/22304>
+- [Computers and Smartphones at Home in ZIP Code 23060 (Glen Allen, VA)](computers-and-smartphones-23060.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/23060>
+- [Computers and Smartphones at Home in ZIP Code 23231 (Henrico, VA)](computers-and-smartphones-23231.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/23231>
+- [Computers and Smartphones at Home in ZIP Code 23455 (Virginia Beach, VA)](computers-and-smartphones-23455.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/23455>
+- [Computers and Smartphones at Home in ZIP Code 24060 (Blacksburg, VA)](computers-and-smartphones-24060.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/24060>
+- [Computers and Smartphones at Home in ZIP Code 25213 (Winfield, WV)](computers-and-smartphones-25213.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/25213>
+- [Computers and Smartphones at Home in ZIP Code 25401 (Martinsburg, WV)](computers-and-smartphones-25401.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/25401>
+- [Computers and Smartphones at Home in ZIP Code 25438 (Ranson, WV)](computers-and-smartphones-25438.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/25438>
+- [Computers and Smartphones at Home in ZIP Code 25704 (Huntington, WV)](computers-and-smartphones-25704.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/25704>
+- [Computers and Smartphones at Home in ZIP Code 26104 (Parkersburg, WV)](computers-and-smartphones-26104.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/26104>
+- [Computers and Smartphones at Home in ZIP Code 26426 (Salem, WV)](computers-and-smartphones-26426.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/26426>
+- [Computers and Smartphones at Home in ZIP Code 27105 (Winston-Salem, NC)](computers-and-smartphones-27105.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/27105>
+- [Computers and Smartphones at Home in ZIP Code 27405 (Greensboro, NC)](computers-and-smartphones-27405.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/27405>
+- [Computers and Smartphones at Home in ZIP Code 27560 (Morrisville, NC)](computers-and-smartphones-27560.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/27560>
+- [Computers and Smartphones at Home in ZIP Code 27705 (Durham, NC)](computers-and-smartphones-27705.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/27705>
+- [Computers and Smartphones at Home in ZIP Code 28105 (Matthews, NC)](computers-and-smartphones-28105.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/28105>
+- [Computers and Smartphones at Home in ZIP Code 28216 (Charlotte, NC)](computers-and-smartphones-28216.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/28216>
+- [Computers and Smartphones at Home in ZIP Code 28451 (Leland, NC)](computers-and-smartphones-28451.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/28451>
+- [Computers and Smartphones at Home in ZIP Code 29072 (Lexington, SC)](computers-and-smartphones-29072.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/29072>
+- [Computers and Smartphones at Home in ZIP Code 29301 (Spartanburg, SC)](computers-and-smartphones-29301.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/29301>
+- [Computers and Smartphones at Home in ZIP Code 29445 (Goose Creek, SC)](computers-and-smartphones-29445.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/29445>
+- [Computers and Smartphones at Home in ZIP Code 29527 (Conway, SC)](computers-and-smartphones-29527.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/29527>
+- [Computers and Smartphones at Home in ZIP Code 29621 (Anderson, SC)](computers-and-smartphones-29621.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/29621>
+- [Computers and Smartphones at Home in ZIP Code 29690 (Travelers Rest, SC)](computers-and-smartphones-29690.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/29690>
+- [Computers and Smartphones at Home in ZIP Code 29906 (Beaufort, SC)](computers-and-smartphones-29906.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/29906>
+- [Computers and Smartphones at Home in ZIP Code 30038 (Lithonia, GA)](computers-and-smartphones-30038.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/30038>
+- [Computers and Smartphones at Home in ZIP Code 30064 (Marietta, GA)](computers-and-smartphones-30064.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/30064>
+- [Computers and Smartphones at Home in ZIP Code 30102 (Acworth, GA)](computers-and-smartphones-30102.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/30102>
+- [Computers and Smartphones at Home in ZIP Code 30165 (Rome, GA)](computers-and-smartphones-30165.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/30165>
+- [Computers and Smartphones at Home in ZIP Code 30318 (Atlanta, GA)](computers-and-smartphones-30318.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/30318>
+- [Computers and Smartphones at Home in ZIP Code 30736 (Ringgold, GA)](computers-and-smartphones-30736.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/30736>
+- [Computers and Smartphones at Home in ZIP Code 32068 (Middleburg, FL)](computers-and-smartphones-32068.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/32068>
+- [Computers and Smartphones at Home in ZIP Code 32303 (Tallahassee, FL)](computers-and-smartphones-32303.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/32303>
+- [Computers and Smartphones at Home in ZIP Code 32824 (Orlando, FL)](computers-and-smartphones-32824.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/32824>
+- [Computers and Smartphones at Home in ZIP Code 33027 (Hollywood, FL)](computers-and-smartphones-33027.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/33027>
+- [Computers and Smartphones at Home in ZIP Code 33176 (Miami, FL)](computers-and-smartphones-33176.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/33176>
+- [Computers and Smartphones at Home in ZIP Code 33411 (West Palm Beach, FL)](computers-and-smartphones-33411.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/33411>
+- [Computers and Smartphones at Home in ZIP Code 34293 (Venice, FL)](computers-and-smartphones-34293.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/34293>
+- [Computers and Smartphones at Home in ZIP Code 35023 (Bessemer, AL)](computers-and-smartphones-35023.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/35023>
+- [Computers and Smartphones at Home in ZIP Code 35215 (Birmingham, AL)](computers-and-smartphones-35215.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/35215>
+- [Computers and Smartphones at Home in ZIP Code 35603 (Decatur, AL)](computers-and-smartphones-35603.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/35603>
+- [Computers and Smartphones at Home in ZIP Code 35801 (Huntsville, AL)](computers-and-smartphones-35801.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/35801>
+- [Computers and Smartphones at Home in ZIP Code 36116 (Montgomery, AL)](computers-and-smartphones-36116.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/36116>
+- [Computers and Smartphones at Home in ZIP Code 36532 (Fairhope, AL)](computers-and-smartphones-36532.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/36532>
+- [Computers and Smartphones at Home in ZIP Code 36830 (Auburn, AL)](computers-and-smartphones-36830.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/36830>
+- [Computers and Smartphones at Home in ZIP Code 37067 (Franklin, TN)](computers-and-smartphones-37067.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/37067>
+- [Computers and Smartphones at Home in ZIP Code 37160 (Shelbyville, TN)](computers-and-smartphones-37160.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/37160>
+- [Computers and Smartphones at Home in ZIP Code 37312 (Cleveland, TN)](computers-and-smartphones-37312.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/37312>
+- [Computers and Smartphones at Home in ZIP Code 37659 (Jonesborough, TN)](computers-and-smartphones-37659.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/37659>
+- [Computers and Smartphones at Home in ZIP Code 37921 (Knoxville, TN)](computers-and-smartphones-37921.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/37921>
+- [Computers and Smartphones at Home in ZIP Code 38116 (Memphis, TN)](computers-and-smartphones-38116.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/38116>
+- [Computers and Smartphones at Home in ZIP Code 38606 (Batesville, MS)](computers-and-smartphones-38606.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/38606>
+- [Computers and Smartphones at Home in ZIP Code 38701 (Greenville, MS)](computers-and-smartphones-38701.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/38701>
+- [Computers and Smartphones at Home in ZIP Code 39051 (Carthage, MS)](computers-and-smartphones-39051.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/39051>
+- [Computers and Smartphones at Home in ZIP Code 39208 (Pearl, MS)](computers-and-smartphones-39208.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/39208>
+- [Computers and Smartphones at Home in ZIP Code 39401 (Hattiesburg, MS)](computers-and-smartphones-39401.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/39401>
+- [Computers and Smartphones at Home in ZIP Code 39501 (Gulfport, MS)](computers-and-smartphones-39501.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/39501>
+- [Computers and Smartphones at Home in ZIP Code 39571 (Pass Christian, MS)](computers-and-smartphones-39571.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/39571>
+- [Computers and Smartphones at Home in ZIP Code 40059 (Prospect, KY)](computers-and-smartphones-40059.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/40059>
+- [Computers and Smartphones at Home in ZIP Code 40219 (Louisville, KY)](computers-and-smartphones-40219.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/40219>
+- [Computers and Smartphones at Home in ZIP Code 40330 (Harrodsburg, KY)](computers-and-smartphones-40330.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/40330>
+- [Computers and Smartphones at Home in ZIP Code 40504 (Lexington, KY)](computers-and-smartphones-40504.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/40504>
+- [Computers and Smartphones at Home in ZIP Code 41011 (Covington, KY)](computers-and-smartphones-41011.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/41011>
+- [Computers and Smartphones at Home in ZIP Code 42025 (Benton, KY)](computers-and-smartphones-42025.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/42025>
+- [Computers and Smartphones at Home in ZIP Code 42431 (Madisonville, KY)](computers-and-smartphones-42431.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/42431>
+- [Computers and Smartphones at Home in ZIP Code 43068 (Reynoldsburg, OH)](computers-and-smartphones-43068.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/43068>
+- [Computers and Smartphones at Home in ZIP Code 43224 (Columbus, OH)](computers-and-smartphones-43224.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/43224>
+- [Computers and Smartphones at Home in ZIP Code 44039 (North Ridgeville, OH)](computers-and-smartphones-44039.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/44039>
+- [Computers and Smartphones at Home in ZIP Code 44130 (Cleveland, OH)](computers-and-smartphones-44130.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/44130>
+- [Computers and Smartphones at Home in ZIP Code 44720 (North Canton, OH)](computers-and-smartphones-44720.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/44720>
+- [Computers and Smartphones at Home in ZIP Code 45211 (Cincinnati, OH)](computers-and-smartphones-45211.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/45211>
+- [Computers and Smartphones at Home in ZIP Code 46032 (Carmel, IN)](computers-and-smartphones-46032.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/46032>
+- [Computers and Smartphones at Home in ZIP Code 46142 (Greenwood, IN)](computers-and-smartphones-46142.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/46142>
+- [Computers and Smartphones at Home in ZIP Code 46222 (Indianapolis, IN)](computers-and-smartphones-46222.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/46222>
+- [Computers and Smartphones at Home in ZIP Code 46304 (Chesterton, IN)](computers-and-smartphones-46304.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/46304>
+- [Computers and Smartphones at Home in ZIP Code 46530 (Granger, IN)](computers-and-smartphones-46530.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/46530>
+- [Computers and Smartphones at Home in ZIP Code 46947 (Logansport, IN)](computers-and-smartphones-46947.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/46947>
+- [Computers and Smartphones at Home in ZIP Code 47711 (Evansville, IN)](computers-and-smartphones-47711.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/47711>
+- [Computers and Smartphones at Home in ZIP Code 48044 (Macomb, MI)](computers-and-smartphones-48044.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/48044>
+- [Computers and Smartphones at Home in ZIP Code 48127 (Dearborn Heights, MI)](computers-and-smartphones-48127.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/48127>
+- [Computers and Smartphones at Home in ZIP Code 48197 (Ypsilanti, MI)](computers-and-smartphones-48197.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/48197>
+- [Computers and Smartphones at Home in ZIP Code 48307 (Rochester, MI)](computers-and-smartphones-48307.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/48307>
+- [Computers and Smartphones at Home in ZIP Code 48823 (East Lansing, MI)](computers-and-smartphones-48823.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/48823>
+- [Computers and Smartphones at Home in ZIP Code 49417 (Grand Haven, MI)](computers-and-smartphones-49417.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/49417>
+- [Computers and Smartphones at Home in ZIP Code 49508 (Grand Rapids, MI)](computers-and-smartphones-49508.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/49508>
+- [Computers and Smartphones at Home in ZIP Code 50111 (Grimes, IA)](computers-and-smartphones-50111.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/50111>
+- [Computers and Smartphones at Home in ZIP Code 50309 (Des Moines, IA)](computers-and-smartphones-50309.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/50309>
+- [Computers and Smartphones at Home in ZIP Code 50325 (Clive, IA)](computers-and-smartphones-50325.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/50325>
+- [Computers and Smartphones at Home in ZIP Code 51104 (Sioux City, IA)](computers-and-smartphones-51104.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/51104>
+- [Computers and Smartphones at Home in ZIP Code 52240 (Iowa City, IA)](computers-and-smartphones-52240.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/52240>
+- [Computers and Smartphones at Home in ZIP Code 52577 (Oskaloosa, IA)](computers-and-smartphones-52577.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/52577>
+- [Computers and Smartphones at Home in ZIP Code 53051 (Menomonee Falls, WI)](computers-and-smartphones-53051.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/53051>
+- [Computers and Smartphones at Home in ZIP Code 53154 (Oak Creek, WI)](computers-and-smartphones-53154.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/53154>
+- [Computers and Smartphones at Home in ZIP Code 53214 (Milwaukee, WI)](computers-and-smartphones-53214.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/53214>
+- [Computers and Smartphones at Home in ZIP Code 53403 (Racine, WI)](computers-and-smartphones-53403.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/53403>
+- [Computers and Smartphones at Home in ZIP Code 53711 (Madison, WI)](computers-and-smartphones-53711.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/53711>
+- [Computers and Smartphones at Home in ZIP Code 54401 (Wausau, WI)](computers-and-smartphones-54401.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/54401>
+- [Computers and Smartphones at Home in ZIP Code 54901 (Oshkosh, WI)](computers-and-smartphones-54901.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/54901>
+- [Computers and Smartphones at Home in ZIP Code 55025 (Forest Lake, MN)](computers-and-smartphones-55025.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/55025>
+- [Computers and Smartphones at Home in ZIP Code 55110 (Saint Paul, MN)](computers-and-smartphones-55110.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/55110>
+- [Computers and Smartphones at Home in ZIP Code 55128 (Saint Paul, MN)](computers-and-smartphones-55128.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/55128>
+- [Computers and Smartphones at Home in ZIP Code 55372 (Prior Lake, MN)](computers-and-smartphones-55372.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/55372>
+- [Computers and Smartphones at Home in ZIP Code 55419 (Minneapolis, MN)](computers-and-smartphones-55419.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/55419>
+- [Computers and Smartphones at Home in ZIP Code 55448 (Minneapolis, MN)](computers-and-smartphones-55448.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/55448>
+- [Computers and Smartphones at Home in ZIP Code 56308 (Alexandria, MN)](computers-and-smartphones-56308.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/56308>
+- [Computers and Smartphones at Home in ZIP Code 57029 (Freeman, SD)](computers-and-smartphones-57029.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/57029>
+- [Computers and Smartphones at Home in ZIP Code 57069 (Vermillion, SD)](computers-and-smartphones-57069.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/57069>
+- [Computers and Smartphones at Home in ZIP Code 57225 (Clark, SD)](computers-and-smartphones-57225.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/57225>
+- [Computers and Smartphones at Home in ZIP Code 57369 (Platte, SD)](computers-and-smartphones-57369.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/57369>
+- [Computers and Smartphones at Home in ZIP Code 57580 (Winner, SD)](computers-and-smartphones-57580.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/57580>
+- [Computers and Smartphones at Home in ZIP Code 57730 (Custer, SD)](computers-and-smartphones-57730.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/57730>
+- [Computers and Smartphones at Home in ZIP Code 58012 (Casselton, ND)](computers-and-smartphones-58012.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/58012>
+- [Computers and Smartphones at Home in ZIP Code 58075 (Wahpeton, ND)](computers-and-smartphones-58075.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/58075>
+- [Computers and Smartphones at Home in ZIP Code 58257 (Mayville, ND)](computers-and-smartphones-58257.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/58257>
+- [Computers and Smartphones at Home in ZIP Code 58356 (New Rockford, ND)](computers-and-smartphones-58356.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/58356>
+- [Computers and Smartphones at Home in ZIP Code 58504 (Bismarck, ND)](computers-and-smartphones-58504.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/58504>
+- [Computers and Smartphones at Home in ZIP Code 58623 (Bowman, ND)](computers-and-smartphones-58623.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/58623>
+- [Computers and Smartphones at Home in ZIP Code 58784 (Stanley, ND)](computers-and-smartphones-58784.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/58784>
+- [Computers and Smartphones at Home in ZIP Code 59047 (Livingston, MT)](computers-and-smartphones-59047.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/59047>
+- [Computers and Smartphones at Home in ZIP Code 59301 (Miles City, MT)](computers-and-smartphones-59301.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/59301>
+- [Computers and Smartphones at Home in ZIP Code 59501 (Havre, MT)](computers-and-smartphones-59501.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/59501>
+- [Computers and Smartphones at Home in ZIP Code 59714 (Belgrade, MT)](computers-and-smartphones-59714.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/59714>
+- [Computers and Smartphones at Home in ZIP Code 59803 (Missoula, MT)](computers-and-smartphones-59803.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/59803>
+- [Computers and Smartphones at Home in ZIP Code 59864 (Ronan, MT)](computers-and-smartphones-59864.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/59864>
+- [Computers and Smartphones at Home in ZIP Code 59935 (Troy, MT)](computers-and-smartphones-59935.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/59935>
+- [Computers and Smartphones at Home in ZIP Code 60089 (Buffalo Grove, IL)](computers-and-smartphones-60089.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/60089>
+- [Computers and Smartphones at Home in ZIP Code 60411 (Chicago Heights, IL)](computers-and-smartphones-60411.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/60411>
+- [Computers and Smartphones at Home in ZIP Code 60564 (Naperville, IL)](computers-and-smartphones-60564.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/60564>
